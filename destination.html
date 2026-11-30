@@ -4,7 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Discover the most beautiful destinations in Albania with Albania Explorer.">
+
+    <meta name="theme-color" content="#080D17">
+
     <title>Discover Albania | Albania Explorer</title>
 
     <link rel="stylesheet" href="style.css">
@@ -13,26 +17,40 @@
 
 <body class="destination-page">
 
-    <header class="site-header">
-        <a href="index.html" class="logo">ALBANIA <span>EXPLORER</span></a>
+    <!-- NAVIGATION BAR -->
 
-        <nav>
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            ALBANIA <span>EXPLORER</span>
+        </a>
+
+        <nav class="site-nav">
             <a href="index.html">Home</a>
-            <a href="map.html">Explore Map</a>
+            <a href="#destination-overview">Explore</a>
+            <a href="map.html">Map</a>
         </nav>
 
-        <select id="languageSwitcher" aria-label="Select language">
-            <option value="en">English</option>
-            <option value="sq">Shqip</option>
-        </select>
+        <div class="header-actions">
+
+            <select id="languageSwitcher" aria-label="Select language">
+                <option value="en">🇬🇧 English</option>
+                <option value="sq">🇦🇱 Shqip</option>
+            </select>
+
+        </div>
+
     </header>
+
 
     <main>
 
         <section class="destination-hero">
+
             <div class="destination-hero-overlay"></div>
 
             <div class="destination-hero-content">
+
                 <span class="destination-label">EXPLORE ALBANIA</span>
 
                 <h1 id="destinationName">Discover Albania</h1>
@@ -44,10 +62,14 @@
                 <a href="map.html" class="destination-back-button">
                     ← Back to the map
                 </a>
+
             </div>
+
         </section>
 
-        <section class="destination-overview">
+
+        <section class="destination-overview" id="destination-overview">
+
             <div class="destination-section-heading">
                 <span>DISCOVER THE DESTINATION</span>
                 <h2>Overview</h2>
@@ -58,6 +80,7 @@
             </p>
 
             <div class="destination-facts">
+
                 <div class="destination-fact">
                     <span>REGION</span>
                     <strong id="destinationRegion">Albania</strong>
@@ -72,10 +95,14 @@
                     <span>BEST TIME TO VISIT</span>
                     <strong id="destinationSeason">Spring – Summer</strong>
                 </div>
+
             </div>
+
         </section>
 
+
         <section class="destination-attractions">
+
             <div class="destination-section-heading">
                 <span>PLACES TO EXPLORE</span>
                 <h2>Main Attractions</h2>
@@ -84,9 +111,12 @@
             <div id="attractionsContainer" class="attractions-grid">
                 <p>Discover the main attractions of this destination.</p>
             </div>
+
         </section>
 
+
         <section class="destination-gallery">
+
             <div class="destination-section-heading">
                 <span>VISUAL EXPERIENCE</span>
                 <h2>Photo Gallery</h2>
@@ -95,22 +125,31 @@
             <div id="destinationGallery" class="destination-gallery-grid">
                 <p>Photos coming soon.</p>
             </div>
+
         </section>
 
+
         <section class="destination-explore-more">
+
             <h2>Continue Exploring Albania</h2>
-            <p>Discover more places and create your own journey.</p>
+
+            <p>
+                Discover more places and create your own journey.
+            </p>
 
             <a href="map.html" class="destination-back-button">
                 Explore the Map →
             </a>
+
         </section>
 
     </main>
 
+
     <footer class="site-footer">
         <p>© 2026 ALBANIA EXPLORER — Discover the Land of Eagles</p>
     </footer>
+
 
     <script src="main.js"></script>
     <script src="destination.js"></script>
