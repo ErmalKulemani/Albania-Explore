@@ -45,7 +45,6 @@ a {
     padding: 0 7%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
     border-bottom: 1px solid rgba(255,255,255,0.12);
 }
 
@@ -75,52 +74,6 @@ a {
     font-size: 21px;
 }
 
-.navigation {
-    display: flex;
-    align-items: center;
-    gap: 42px;
-}
-
-.navigation a {
-    color: rgba(255,255,255,0.72);
-    font-size: 14px;
-    letter-spacing: 0.5px;
-    transition: color 0.3s;
-}
-
-.navigation a:hover,
-.navigation a.active {
-    color: var(--white);
-}
-
-.navigation a.active::after {
-    content: "";
-    display: block;
-    width: 18px;
-    height: 2px;
-    margin-top: 7px;
-    background: var(--accent);
-}
-
-.header-button {
-    padding: 12px 22px;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    font-size: 13px;
-    letter-spacing: 1px;
-    transition: 0.3s;
-}
-
-.header-button span {
-    color: var(--accent);
-    margin-left: 9px;
-}
-
-.header-button:hover {
-    background: var(--accent);
-    color: #07111e;
-}
-
 /* HERO */
 
 .hero {
@@ -131,12 +84,14 @@ a {
     display: flex;
     align-items: center;
     overflow: hidden;
+    isolation: isolate;
     background: #101e2b;
 }
 
 .hero-background {
     position: absolute;
-    inset: 0;
+    z-index: -2;
+    inset: -2px;
     background-image: url('assets/images/europe-hero.jpg');
     background-size: cover;
     background-position: center;
@@ -145,6 +100,7 @@ a {
 
 .hero-overlay {
     position: absolute;
+    z-index: -1;
     inset: 0;
     background:
         linear-gradient(
@@ -156,8 +112,9 @@ a {
         ),
         linear-gradient(
             0deg,
-            rgba(4,12,23,0.65),
-            transparent 45%
+            rgba(4,12,23,0.65) 0%,
+            rgba(4,12,23,0.15) 55%,
+            rgba(4,12,23,0.25) 100%
         );
 }
 
@@ -223,6 +180,16 @@ a {
 .hero-button:hover {
     background: white;
     transform: translateY(-3px);
+}
+
+/* EUROPE TAGLINE */
+
+.hero-tagline {
+    margin-top: 42px;
+    color: rgba(255,255,255,0.68);
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: 500;
 }
 
 /* DESTINATION CARDS */
@@ -353,70 +320,12 @@ a {
     opacity: 1;
 }
 
-/* SIDE INDICATOR */
-
-.side-indicator {
-    position: absolute;
-    z-index: 3;
-    left: 3%;
-    bottom: 22%;
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    color: rgba(255,255,255,0.75);
-    font-family: 'Orbitron', sans-serif;
-    font-size: 10px;
-    letter-spacing: 1px;
-}
-
-.indicator-line {
-    display: block;
-    width: 42px;
-    height: 1px;
-    background: var(--accent);
-    margin-right: 5px;
-}
-
-.indicator-divider {
-    color: var(--accent);
-}
-
-/* BOTTOM INFORMATION */
-
-.hero-bottom {
-    position: absolute;
-    z-index: 3;
-    bottom: 28px;
-    left: 7%;
-    right: 7%;
-    display: flex;
-    justify-content: space-between;
-    color: rgba(255,255,255,0.55);
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-/* FOOTER */
-
-footer {
-    padding: 20px 7%;
-    text-align: center;
-    background: #07111e;
-    color: rgba(255,255,255,0.4);
-    font-size: 10px;
-    letter-spacing: 1.5px;
-}
-
 /* TABLET */
 
 @media (max-width: 1050px) {
 
     .site-header {
         padding: 0 4%;
-    }
-
-    .navigation {
-        gap: 22px;
     }
 
     .hero-content {
@@ -455,15 +364,6 @@ footer {
         height: 32px;
     }
 
-    .navigation {
-        display: none;
-    }
-
-    .header-button {
-        padding: 10px 13px;
-        font-size: 11px;
-    }
-
     .hero {
         height: auto;
         min-height: 100vh;
@@ -493,6 +393,12 @@ footer {
     .hero-eyebrow {
         font-size: 9px;
         letter-spacing: 3px;
+    }
+
+    .hero-tagline {
+        margin-top: 28px;
+        font-size: 9px;
+        line-height: 1.8;
     }
 
     .destinations {
@@ -525,22 +431,6 @@ footer {
         left: 12px;
         right: 12px;
         font-size: 8px;
-    }
-
-    .side-indicator {
-        display: none;
-    }
-
-    .hero-bottom {
-        position: relative;
-        left: auto;
-        right: auto;
-        bottom: auto;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        font-size: 8px;
-        line-height: 1.6;
     }
 
 }
