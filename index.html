@@ -5,247 +5,213 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Discover Albania. Explore its cities, beaches, mountains, history and culture with Albania Explorer.">
+    <meta name="description" content="Explore Europe. Discover Albania, Italy, their landscapes, cities, culture and traditions.">
 
     <meta name="theme-color" content="#080D17">
 
-    <title>Albania Explorer | Discover the Land of Eagles</title>
+    <title>Europe Explore | Discover Europe</title>
 
-    <!-- WEBSITE ICON -->
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <script src="language.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="home.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION BAR -->
+    <!-- HEADER -->
 
-    <header class="header" id="home">
+    <header class="site-header">
 
         <a href="#home" class="logo">
             <span class="logo-symbol">✦</span>
-            ALBANIA <span>EXPLORER</span>
+            EUROPE <span>EXPLORE</span>
         </a>
 
         <nav class="navigation">
-            <a href="#home" data-i18n="nav-home">Home</a>
-            <a href="#discover" data-i18n="nav-discover">Discover</a>
-            <a href="#experiences" data-i18n="nav-experiences">Experiences</a>
-            <a href="#about" data-i18n="nav-about">About Albania</a>
+            <a href="#home">Home</a>
+            <a href="#countries">Countries</a>
+            <a href="#about">About</a>
         </nav>
 
-        <div class="header-actions">
-
-            <select id="languageSwitcher" aria-label="Select language">
-                <option value="en">🇬🇧 EN</option>
-                <option value="sq">🇦🇱 SQ</option>
-            </select>
-
-            <a href="#explore" class="header-explore">
-                Explore →
-            </a>
-
-        </div>
+        <a href="#countries" class="header-button">
+            EXPLORE <span>→</span>
+        </a>
 
     </header>
 
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
 
     <main>
 
-        <section class="hero">
+        <section class="hero" id="home">
 
             <div class="hero-background"></div>
-
             <div class="hero-overlay"></div>
 
             <div class="hero-content">
 
                 <span class="hero-label">
-                    <span class="flag">🇦🇱</span>
-                    <span data-i18n="hero-label">
-                        WELCOME TO ALBANIA
-                    </span>
+                    <span class="label-line"></span>
+                    YOUR JOURNEY THROUGH EUROPE
                 </span>
 
                 <h1>
-                    ALBANIA
+                    DISCOVER<br>
+                    <span>EUROPE</span>
                 </h1>
 
-                <h2 data-i18n="hero-subtitle">
-                    Discover the Land of Eagles
+                <h2>
+                    One Continent. Countless Stories.
                 </h2>
 
-                <p data-i18n="hero-description">
-                    A land of breathtaking landscapes, crystal-clear
-                    waters, ancient history and unforgettable
-                    experiences. Discover the beauty of Albania.
+                <p>
+                    Explore extraordinary destinations,
+                    discover different cultures and experience
+                    the beauty of Europe.
                 </p>
 
-                <a href="#explore" class="explore-button">
-                    <span data-i18n="explore-button">EXPLORE</span>
-                    <span class="button-arrow">→</span>
+                <a href="#countries" class="hero-button">
+                    EXPLORE COUNTRIES
+                    <span>→</span>
                 </a>
 
                 <div class="hero-caption">
-                    <span>41°19' N — 19°49' E</span>
-                    <span>EUROPE · BALKANS</span>
+                    <span>EUROPE</span>
+                    <span>DISCOVER · EXPLORE · EXPERIENCE</span>
                 </div>
 
             </div>
 
-            <div class="scroll-indicator">
-                <span data-i18n="scroll">SCROLL TO DISCOVER</span>
-                <span>↓</span>
-            </div>
-
-        </section>
-
-
-        <!-- INTRODUCTION -->
-
-        <section class="introduction" id="discover">
-
-            <span class="section-label">
-                DISCOVER THE COUNTRY
-            </span>
-
-            <h2 data-i18n="intro-title">
-                A Small Country. An Extraordinary World.
-            </h2>
-
-            <p data-i18n="intro-description">
-                Located in southeastern Europe, Albania is a country
-                of remarkable contrasts. From the turquoise waters
-                of the Adriatic and Ionian seas to the majestic
-                Albanian Alps, every corner tells a different story.
-
-                Its rich history, welcoming traditions, historic
-                cities and spectacular landscapes make Albania
-                a destination waiting to be discovered.
-            </p>
-
-            <div class="country-highlights">
-
-                <article class="highlight">
-                    <span class="highlight-icon">🌊</span>
-                    <h3>Coastal Beauty</h3>
-                    <p>
-                        Discover spectacular beaches and
-                        crystal-clear Mediterranean waters.
-                    </p>
-                </article>
-
-                <article class="highlight">
-                    <span class="highlight-icon">🏔️</span>
-                    <h3>Wild Nature</h3>
-                    <p>
-                        Explore impressive mountains,
-                        national parks and natural landscapes.
-                    </p>
-                </article>
-
-                <article class="highlight">
-                    <span class="highlight-icon">🏛️</span>
-                    <h3>Ancient History</h3>
-                    <p>
-                        Discover historic towns, castles
-                        and centuries of cultural heritage.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- EXPERIENCES -->
-
-        <section class="experiences" id="experiences">
-
-            <span class="section-label">
-                THE ALBANIAN EXPERIENCE
-            </span>
-
-            <h2 data-i18n="experiences-title">
-                Discover Every Side of Albania
-            </h2>
-
-            <p data-i18n="experiences-description">
-                From the coast to the mountains,
-                from ancient cities to local traditions.
-                There is always something new to discover.
-            </p>
-
-            <div class="experience-categories">
-
-                <article class="experience-item">
-                    <span>01</span>
-                    <h3>BEACHES & SEA</h3>
-                    <p>
-                        Explore the Albanian Riviera,
-                        beautiful beaches and coastal towns.
-                    </p>
-                </article>
-
-                <article class="experience-item">
-                    <span>02</span>
-                    <h3>NATURE & MOUNTAINS</h3>
-                    <p>
-                        Discover national parks,
-                        lakes, rivers and mountain landscapes.
-                    </p>
-                </article>
-
-                <article class="experience-item">
-                    <span>03</span>
-                    <h3>HISTORY & CULTURE</h3>
-                    <p>
-                        Travel through ancient history,
-                        architecture and Albanian traditions.
-                    </p>
-                </article>
-
-                <article class="experience-item">
-                    <span>04</span>
-                    <h3>FOOD & TRADITIONS</h3>
-                    <p>
-                        Discover traditional cuisine,
-                        local products and regional culture.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- EXPLORE ENTRY -->
-
-        <section class="explore-section" id="explore">
-
-            <span class="section-label">
-                YOUR JOURNEY STARTS HERE
-            </span>
-
-            <h2 data-i18n="explore-title">
-                Ready to Explore Albania?
-            </h2>
-
-            <p data-i18n="explore-description">
-                Discover the cities, explore the map,
-                find extraordinary destinations and
-                plan your journey across Albania.
-            </p>
-
-            <a href="map.html" class="explore-button">
-                EXPLORE ALBANIA →
+            <a href="#countries" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
             </a>
+
+        </section>
+
+
+        <!-- COUNTRY SELECTION -->
+
+        <section class="countries-section" id="countries">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    START YOUR JOURNEY
+                </span>
+
+                <h2>
+                    CHOOSE YOUR DESTINATION
+                </h2>
+
+                <p>
+                    Two countries. Two unique experiences.
+                    Discover what makes each one extraordinary.
+                </p>
+
+            </div>
+
+
+            <div class="country-grid">
+
+
+                <!-- ALBANIA -->
+
+                <a href="albania.html" class="country-card albania-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1664361859625-07f20702b6c2?auto=format&fit=crop&w=1400&q=85"
+                        alt="Ksamil, Albanian Riviera"
+                        class="country-image"
+                    >
+
+                    <div class="country-overlay"></div>
+
+                    <div class="country-content">
+
+                        <span class="country-number">01 / EUROPE</span>
+
+                        <span class="country-flag">🇦🇱</span>
+
+                        <h3>ALBANIA</h3>
+
+                        <p>
+                            Discover the Land of Eagles
+                        </p>
+
+                        <span class="country-link">
+                            EXPLORE ALBANIA
+                            <span>→</span>
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- ITALY -->
+
+                <a href="italy/index.html" class="country-card italy-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1459085184239-463574c08a08?auto=format&fit=crop&w=1400&q=85"
+                        alt="Manarola, Cinque Terre, Italy"
+                        class="country-image"
+                    >
+
+                    <div class="country-overlay"></div>
+
+                    <div class="country-content">
+
+                        <span class="country-number">02 / EUROPE</span>
+
+                        <span class="country-flag">🇮🇹</span>
+
+                        <h3>ITALY</h3>
+
+                        <p>
+                            Discover the Beauty of Italy
+                        </p>
+
+                        <span class="country-link">
+                            EXPLORE ITALY
+                            <span>→</span>
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about-section" id="about">
+
+            <span class="section-label">
+                ABOUT EUROPE EXPLORE
+            </span>
+
+            <h2>
+                EVERY COUNTRY HAS A STORY.
+            </h2>
+
+            <p>
+                From breathtaking landscapes to ancient cities,
+                from local traditions to extraordinary cultures,
+                Europe is a continent full of stories waiting
+                to be discovered.
+            </p>
 
         </section>
 
@@ -254,19 +220,19 @@
 
     <!-- FOOTER -->
 
-    <footer class="footer" id="about">
+    <footer class="footer">
 
         <a href="#home" class="logo">
-            ✦ ALBANIA EXPLORER
+            <span class="logo-symbol">✦</span>
+            EUROPE <span>EXPLORE</span>
         </a>
 
         <p>
-            Discover the Land of Eagles.
+            Discover Europe, one country at a time.
         </p>
 
-        <span>
-            © 2026 ALBANIA EXPLORER.
-            ALL RIGHTS RESERVED.
+        <span class="copyright">
+            © 2026 EUROPE EXPLORE. ALL RIGHTS RESERVED.
         </span>
 
     </footer>
