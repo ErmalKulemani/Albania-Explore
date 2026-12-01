@@ -137,10 +137,7 @@ a {
 .hero-background {
     position: absolute;
     inset: 0;
-
-    /* Insert your main panoramic image here */
-
-    background-image: url('');
+    background-image: url('assets/images/europe-hero.jpg');
     background-size: cover;
     background-position: center;
     transform: scale(1.02);
@@ -273,14 +270,12 @@ a {
     transform: scale(1.07);
 }
 
-/* Add your chosen photographs here */
-
 .destination-albania .destination-image {
-    background-image: none;
+    background-image: url('assets/images/albania-card.jpg');
 }
 
 .destination-italy .destination-image {
-    background-image: none;
+    background-image: url('assets/images/italy-card.jpg');
 }
 
 /* CARD OVERLAY */
