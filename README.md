@@ -1,2 +1,2 @@
-# Albania-Explore
-Interactive tourist guide to Albania
+# Europe-Explore
+Interactive Travel Guide to Europe
