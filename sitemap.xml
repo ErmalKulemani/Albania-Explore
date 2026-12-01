@@ -1,16 +1,59 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+    <!-- EUROPE EXPLORE -->
     <url>
         <loc>https://ermalkulemani.github.io/Europe-Explore/</loc>
     </url>
 
+    <!-- MAIN PAGES -->
     <url>
         <loc>https://ermalkulemani.github.io/Europe-Explore/albania.html</loc>
     </url>
-
     <url>
-        <loc>https://ermalkulemani.github.io/Europe-Explore/italy/</loc>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/italy/index.html</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/map.html</loc>
+    </url>
+
+    <!-- ALBANIAN DESTINATIONS -->
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=tirana</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=shkoder</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=durres</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=berat</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=gjirokaster</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=vlore</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=sarande</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=ksamil</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=kruje</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=theth</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=valbone</loc>
+    </url>
+    <url>
+        <loc>https://ermalkulemani.github.io/Europe-Explore/destination.html?place=butrint</loc>
     </url>
 
 </urlset>
