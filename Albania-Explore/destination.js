@@ -8,7 +8,7 @@ const bilingual = (en, sq) => ({ en, sq });
 
 const destinationData = {
     tirana: {
-        image: "assets/images/destinations/Tirana Panorama.jpg",
+        image: "../assets/images/destinations/Tirana Panorama.jpg",
         name: bilingual("Tirana", "Tirana"),
         subtitle: bilingual(
             "Discover the vibrant capital of Albania.",
@@ -68,7 +68,7 @@ const destinationData = {
     },
 
     shkoder: {
-        image: "assets/images/destinations/Shkoder Panorama.jpg",
+        image: "../assets/images/destinations/Shkoder Panorama.jpg",
         name: bilingual("Shkodër", "Shkodër"),
         subtitle: bilingual(
             "Explore one of Albania's oldest historic cities.",
@@ -128,7 +128,7 @@ const destinationData = {
     },
 
     durres: {
-        image: "assets/images/destinations/Durres Panorama.jpg",
+        image: "../assets/images/destinations/Durres Panorama.jpg",
         name: bilingual("Durrës", "Durrës"),
         subtitle: bilingual(
             "Discover the history and beaches of the Adriatic coast.",
@@ -188,7 +188,7 @@ const destinationData = {
     },
 
     berat: {
-        image: "assets/images/destinations/Berat Panorama.jpg",
+        image: "../assets/images/destinations/Berat Panorama.jpg",
         name: bilingual("Berat", "Berat"),
         subtitle: bilingual(
             "Discover the city of a thousand windows.",
@@ -248,7 +248,7 @@ const destinationData = {
     },
 
     gjirokaster: {
-        image: "assets/images/destinations/Gjirokaster Panorama.jpg",
+        image: "../assets/images/destinations/Gjirokaster Panorama.jpg",
         name: bilingual("Gjirokastër", "Gjirokastër"),
         subtitle: bilingual(
             "Explore the stone city of southern Albania.",
@@ -308,7 +308,7 @@ const destinationData = {
     },
 
     vlore: {
-        image: "assets/images/destinations/Vlore Panorama.jpg",
+        image: "../assets/images/destinations/Vlore Panorama.jpg",
         name: bilingual("Vlorë", "Vlorë"),
         subtitle: bilingual(
             "Discover the meeting point of the Adriatic and Ionian seas.",
@@ -368,7 +368,7 @@ const destinationData = {
     },
 
     sarande: {
-        image: "assets/images/destinations/Sarande Panorama.jpg",
+        image: "../assets/images/destinations/Sarande Panorama.jpg",
         name: bilingual("Sarandë", "Sarandë"),
         subtitle: bilingual(
             "Discover the beauty of the Albanian Riviera.",
@@ -428,7 +428,7 @@ const destinationData = {
     },
 
     ksamil: {
-        image: "assets/images/destinations/Ksamil Panorama.jpg",
+        image: "../assets/images/destinations/Ksamil Panorama.jpg",
         name: bilingual("Ksamil", "Ksamil"),
         subtitle: bilingual(
             "Explore the turquoise waters of the Albanian Riviera.",
@@ -488,7 +488,7 @@ const destinationData = {
     },
 
     kruje: {
-        image: "assets/images/destinations/Kruje Panorama.jpg",
+        image: "../assets/images/destinations/Kruje Panorama.jpg",
         name: bilingual("Krujë", "Krujë"),
         subtitle: bilingual(
             "Discover the historic home of Albania's national hero.",
@@ -548,7 +548,7 @@ const destinationData = {
     },
 
     theth: {
-        image: "assets/images/destinations/Theth Panorama.jpg",
+        image: "../assets/images/destinations/Theth Panorama.jpg",
         name: bilingual("Theth", "Theth"),
         subtitle: bilingual(
             "Experience the wild beauty of the Albanian Alps.",
@@ -608,7 +608,7 @@ const destinationData = {
     },
 
     valbone: {
-        image: "assets/images/destinations/Valbone Panorama.jpg",
+        image: "../assets/images/destinations/Valbone Panorama.jpg",
         name: bilingual("Valbonë", "Valbonë"),
         subtitle: bilingual(
             "Discover the spectacular Valbona Valley.",
@@ -668,7 +668,7 @@ const destinationData = {
     },
 
     butrint: {
-        image: "assets/images/destinations/Butrint Panorama.jpg",
+        image: "../assets/images/destinations/Butrint Panorama.jpg",
         name: bilingual("Butrint", "Butrint"),
         subtitle: bilingual(
             "Travel through thousands of years of history.",
