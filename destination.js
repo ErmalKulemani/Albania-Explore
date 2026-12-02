@@ -1,17 +1,12 @@
 
 /* =========================================
-   ALBANIA EXPLORER
+   ALBANIA EXPLORE
    DESTINATION SYSTEM
 ========================================= */
 
 const bilingual = (en, sq) => ({ en, sq });
 
 const destinationData = {
-
-    /* =====================================
-       TIRANA
-    ===================================== */
-
     tirana: {
         image: "assets/images/destinations/Tirana Panorama.jpg",
         name: bilingual("Tirana", "Tirana"),
@@ -71,10 +66,6 @@ const destinationData = {
             }
         ]
     },
-
-    /* =====================================
-       SHKODËR
-    ===================================== */
 
     shkoder: {
         image: "assets/images/destinations/Shkoder Panorama.jpg",
@@ -136,10 +127,6 @@ const destinationData = {
         ]
     },
 
-    /* =====================================
-       DURRËS
-    ===================================== */
-
     durres: {
         image: "assets/images/destinations/Durres Panorama.jpg",
         name: bilingual("Durrës", "Durrës"),
@@ -199,10 +186,6 @@ const destinationData = {
             }
         ]
     },
-
-    /* =====================================
-       BERAT
-    ===================================== */
 
     berat: {
         image: "assets/images/destinations/Berat Panorama.jpg",
@@ -264,10 +247,6 @@ const destinationData = {
         ]
     },
 
-    /* =====================================
-       GJIROKASTËR
-    ===================================== */
-
     gjirokaster: {
         image: "assets/images/destinations/Gjirokaster Panorama.jpg",
         name: bilingual("Gjirokastër", "Gjirokastër"),
@@ -327,10 +306,6 @@ const destinationData = {
             }
         ]
     },
-
-    /* =====================================
-       VLORË
-    ===================================== */
 
     vlore: {
         image: "assets/images/destinations/Vlore Panorama.jpg",
@@ -392,10 +367,6 @@ const destinationData = {
         ]
     },
 
-    /* =====================================
-       SARANDË
-    ===================================== */
-
     sarande: {
         image: "assets/images/destinations/Sarande Panorama.jpg",
         name: bilingual("Sarandë", "Sarandë"),
@@ -455,10 +426,6 @@ const destinationData = {
             }
         ]
     },
-
-    /* =====================================
-       KSAMIL
-    ===================================== */
 
     ksamil: {
         image: "assets/images/destinations/Ksamil Panorama.jpg",
@@ -520,10 +487,6 @@ const destinationData = {
         ]
     },
 
-    /* =====================================
-       KRUJË
-    ===================================== */
-
     kruje: {
         image: "assets/images/destinations/Kruje Panorama.jpg",
         name: bilingual("Krujë", "Krujë"),
@@ -583,10 +546,6 @@ const destinationData = {
             }
         ]
     },
-
-    /* =====================================
-       THETH
-    ===================================== */
 
     theth: {
         image: "assets/images/destinations/Theth Panorama.jpg",
@@ -648,10 +607,6 @@ const destinationData = {
         ]
     },
 
-    /* =====================================
-       VALBONË
-    ===================================== */
-
     valbone: {
         image: "assets/images/destinations/Valbone Panorama.jpg",
         name: bilingual("Valbonë", "Valbonë"),
@@ -711,10 +666,6 @@ const destinationData = {
             }
         ]
     },
-
-    /* =====================================
-       BUTRINT
-    ===================================== */
 
     butrint: {
         image: "assets/images/destinations/Butrint Panorama.jpg",
@@ -779,7 +730,7 @@ const destinationData = {
 
 
 /* =========================================
-   LANGUAGE
+   LANGUAGE AND INTERFACE TRANSLATIONS
 ========================================= */
 
 let destinationLanguage =
@@ -796,38 +747,38 @@ const destinationInterface = {
         overviewTitle: "Overview",
         attractions: "PLACES TO EXPLORE",
         attractionsTitle: "Main Attractions",
-        gallery: "VISUAL EXPERIENCE",
-        galleryTitle: "Photo Gallery",
-        continue: "Continue Exploring Albania",
-        continueText: "Discover more places and create your own journey.",
-        back: "← Back to the map",
-        map: "Explore the Map →",
+        back: "← BACK TO THE CITY",
         region: "REGION",
         type: "TYPE",
         season: "BEST TIME TO VISIT",
-        noDestination: "Destination not found.",
-        noGallery: "Photos coming soon."
+        noDestination: "Destination not found."
     },
-
     sq: {
         discover: "ZBULONI SHQIPËRINË",
         overview: "ZBULONI DESTINACIONIN",
         overviewTitle: "Përmbledhje",
         attractions: "VENDE PËR T'U EKSPLORUAR",
         attractionsTitle: "Atraksionet Kryesore",
-        gallery: "PËRVOJË VIZUALE",
-        galleryTitle: "Galeria e Fotove",
-        continue: "Vazhdoni të Eksploroni Shqipërinë",
-        continueText: "Zbuloni vende të tjera dhe krijoni udhëtimin tuaj.",
-        back: "← Kthehu te harta",
-        map: "Eksploroni Hartën →",
+        back: "← KTHEHU TEK QYTETI",
         region: "RAJONI",
         type: "LLOJI",
         season: "KOHA MË E MIRË PËR VIZITË",
-        noDestination: "Destinacioni nuk u gjet.",
-        noGallery: "Fotot do të shtohen së shpejti."
+        noDestination: "Destinacioni nuk u gjet."
     }
 };
+
+
+/* =========================================
+   SAFE ELEMENT UPDATE
+========================================= */
+
+function setText(selector, value) {
+    const element = document.querySelector(selector);
+
+    if (element) {
+        element.textContent = value;
+    }
+}
 
 
 /* =========================================
@@ -837,13 +788,11 @@ const destinationInterface = {
 function getDestinationKey() {
     const params = new URLSearchParams(window.location.search);
 
-    const place = (params.get("place") || "tirana")
+    return (params.get("place") || "tirana")
         .toLowerCase()
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")
         .replace(/[^a-z0-9]/g, "");
-
-    return place;
 }
 
 
@@ -854,21 +803,20 @@ function getDestinationKey() {
 function renderDestination() {
     const key = getDestinationKey();
     const destination = destinationData[key];
+    const ui = destinationInterface[destinationLanguage];
+
+    document.documentElement.lang = destinationLanguage;
 
     if (!destination) {
         const nameElement = document.getElementById("destinationName");
 
         if (nameElement) {
-            nameElement.textContent =
-                destinationInterface[destinationLanguage].noDestination;
+            nameElement.textContent = ui.noDestination;
         }
 
-        document.title = "Destination not found | Albania Explorer";
+        document.title = "Destination not found | Albania Explore";
         return;
     }
-
-    const lang = destinationLanguage;
-    const ui = destinationInterface[lang];
 
     /* HERO IMAGE */
 
@@ -882,82 +830,55 @@ function renderDestination() {
         `;
     }
 
-    document.documentElement.lang = lang;
-
     /* MAIN INFORMATION */
 
-    document.getElementById("destinationName").textContent =
-        destination.name[lang];
+    const fields = {
+        destinationName: destination.name[destinationLanguage],
+        destinationSubtitle: destination.subtitle[destinationLanguage],
+        destinationDescription: destination.description[destinationLanguage],
+        destinationRegion: destination.region[destinationLanguage],
+        destinationType: destination.type[destinationLanguage],
+        destinationSeason: destination.season[destinationLanguage]
+    };
 
-    document.getElementById("destinationSubtitle").textContent =
-        destination.subtitle[lang];
+    Object.entries(fields).forEach(([id, value]) => {
+        const element = document.getElementById(id);
 
-    document.getElementById("destinationDescription").textContent =
-        destination.description[lang];
-
-    document.getElementById("destinationRegion").textContent =
-        destination.region[lang];
-
-    document.getElementById("destinationType").textContent =
-        destination.type[lang];
-
-    document.getElementById("destinationSeason").textContent =
-        destination.season[lang];
+        if (element) {
+            element.textContent = value;
+        }
+    });
 
     /* SECTION TITLES */
 
-    document.querySelector(".destination-label").textContent =
-        ui.discover;
+    setText(".destination-label", ui.discover);
 
-    document.querySelector(
-        ".destination-overview .destination-section-heading span"
-    ).textContent = ui.overview;
+    setText(
+        ".destination-overview .destination-section-heading span",
+        ui.overview
+    );
 
-    document.querySelector(
-        ".destination-overview h2"
-    ).textContent = ui.overviewTitle;
+    setText(".destination-overview h2", ui.overviewTitle);
 
-    document.querySelector(
-        ".destination-attractions .destination-section-heading span"
-    ).textContent = ui.attractions;
+    setText(
+        ".destination-attractions .destination-section-heading span",
+        ui.attractions
+    );
 
-    document.querySelector(
-        ".destination-attractions h2"
-    ).textContent = ui.attractionsTitle;
+    setText(".destination-attractions h2", ui.attractionsTitle);
 
-    document.querySelector(
-        ".destination-gallery .destination-section-heading span"
-    ).textContent = ui.gallery;
+    /* BACK BUTTON */
 
-    document.querySelector(
-        ".destination-gallery h2"
-    ).textContent = ui.galleryTitle;
-
-    /* EXPLORE MORE */
-
-    document.querySelector(
-        ".destination-explore-more h2"
-    ).textContent = ui.continue;
-
-    document.querySelector(
-        ".destination-explore-more p"
-    ).textContent = ui.continueText;
-
-    /* BUTTONS */
-
-    const backButtons = document.querySelectorAll(
+    const backButton = document.querySelector(
         ".destination-back-button"
     );
 
-    if (backButtons[0]) {
-        backButtons[0].textContent = ui.back;
+    if (backButton) {
+        backButton.textContent = ui.back;
+        backButton.href = "map.html";
     }
 
-    if (backButtons[1]) {
-        backButtons[1].textContent = ui.map;
-    }
-
-    /* FACTS */
+    /* FACT LABELS */
 
     const factLabels = document.querySelectorAll(
         ".destination-fact span"
@@ -973,38 +894,35 @@ function renderDestination() {
         "attractionsContainer"
     );
 
-    attractionsContainer.innerHTML = "";
+    if (attractionsContainer) {
+        attractionsContainer.innerHTML = "";
 
-    destination.attractions.forEach(attraction => {
-        const card = document.createElement("article");
-        card.className = "attraction-card";
+        destination.attractions.forEach(attraction => {
+            const card = document.createElement("article");
+            card.className = "attraction-card";
 
-        const content = document.createElement("div");
-        content.className = "attraction-card-content";
+            const content = document.createElement("div");
+            content.className = "attraction-card-content";
 
-        const heading = document.createElement("h3");
-        heading.textContent = attraction.name[lang];
+            const heading = document.createElement("h3");
+            heading.textContent = attraction.name[destinationLanguage];
 
-        const paragraph = document.createElement("p");
-        paragraph.textContent = attraction.description[lang];
+            const paragraph = document.createElement("p");
+            paragraph.textContent =
+                attraction.description[destinationLanguage];
 
-        content.appendChild(heading);
-        content.appendChild(paragraph);
+            content.appendChild(heading);
+            content.appendChild(paragraph);
+            card.appendChild(content);
 
-        card.appendChild(content);
-
-        attractionsContainer.appendChild(card);
-    });
-
-    /* GALLERY */
-
-    document.getElementById("destinationGallery").textContent =
-        ui.noGallery;
+            attractionsContainer.appendChild(card);
+        });
+    }
 
     /* PAGE TITLE */
 
     document.title =
-        destination.name[lang] + " | Albania Explorer";
+        destination.name[destinationLanguage] + " | Albania Explore";
 }
 
 
@@ -1020,6 +938,8 @@ function initializeDestinationLanguage() {
     switcher.value = destinationLanguage;
 
     switcher.addEventListener("change", function () {
+        if (!["en", "sq"].includes(this.value)) return;
+
         destinationLanguage = this.value;
 
         localStorage.setItem(
