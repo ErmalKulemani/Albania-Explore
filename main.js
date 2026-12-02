@@ -1,6 +1,6 @@
 
 /* =========================================
-   ALBANIA EXPLORER
+   ALBANIA EXPLORE
    DESTINATION CARDS SYSTEM
 ========================================= */
 
@@ -159,7 +159,7 @@ const pageTranslations = {
         discoverNumber: "02 / YOUR JOURNEY",
         discoverTitle: "Every destination has a story.",
         discoverDescription: "From historic towns to beautiful coastal escapes, find the places that make Albania unforgettable.",
-        backHome: "BACK TO HOME",
+        backHome: "BACK TO EUROPE EXPLORE",
         footerTagline: "DISCOVER THE LAND OF EAGLES",
         openDestination: "DISCOVER"
     },
@@ -178,7 +178,7 @@ const pageTranslations = {
         discoverNumber: "02 / UDHËTIMI JUAJ",
         discoverTitle: "Çdo destinacion ka një histori.",
         discoverDescription: "Nga qytetet historike te brigjet e bukura, zbuloni vendet që e bëjnë Shqipërinë të paharrueshme.",
-        backHome: "KTHEHU NË KRYEFAQE",
+        backHome: "KTHEHU TE EUROPE EXPLORE",
         footerTagline: "ZBULONI VENDIN E SHQIPONJAVE",
         openDestination: "ZBULONI"
     }
