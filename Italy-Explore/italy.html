@@ -1,13 +1,14 @@
 
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Discover Italy. Explore its extraordinary destinations, history, culture and landscapes.">
-    <meta name="theme-color" content="#07130e">
+    <meta name="description" content="Discover Italy with Italy Explore.">
+
+    <meta name="theme-color" content="#080D17">
 
     <title>Italy Explore | Discover Italy</title>
 
@@ -15,251 +16,71 @@
     <script src="main.js" defer></script>
 </head>
 
-<body class="italy-page">
+<body>
 
     <!-- HEADER -->
+    <header class="site-header">
 
-    <header class="italy-header">
-
-        <a href="italy.html" class="italy-logo">
-            <span class="logo-symbol">I</span>
-            <span>ITALY EXPLORE</span>
+        <a href="italy.html" class="logo">
+            <span class="logo-symbol">✦</span>
+            <span>ITALY <strong>EXPLORE</strong></span>
         </a>
 
-        <nav class="italy-nav">
-            <a href="italy.html" class="active" data-it="HOME" data-en="HOME">HOME</a>
-            <a href="#about" data-it="L'ITALIA" data-en="ITALY">L'ITALIA</a>
-            <a href="#destinations" data-it="DESTINAZIONI" data-en="DESTINATIONS">DESTINAZIONI</a>
-            <a href="#experiences" data-it="ESPERIENZE" data-en="EXPERIENCES">ESPERIENZE</a>
-        </nav>
-
-        <div class="italy-actions">
-            <select id="language-select" aria-label="Select language">
-                <option value="it">IT</option>
-                <option value="en">EN</option>
-            </select>
+        <div class="language-selector">
+            <button type="button" class="language-btn active" data-lang="en">EN</button>
+            <button type="button" class="language-btn" data-lang="it">IT</button>
         </div>
 
     </header>
 
 
-    <!-- HERO SECTION -->
-
+    <!-- MAIN INTRODUCTION -->
     <main>
 
-        <section class="italy-hero">
+        <section class="hero">
 
-            <div class="hero-image">
+            <!-- MAIN IMAGE -->
+            <div class="hero-background">
                 <img
-                    src="assets/images/italy-hero.jpg"
-                    alt="Panoramic landscape of Italy"
+                    src="../assets/images/Italy Panorama.jpg"
+                    alt="Panoramic view of Italy"
+                    class="hero-image"
                 >
             </div>
 
             <div class="hero-overlay"></div>
 
+            <!-- HERO CONTENT -->
             <div class="hero-content">
 
-                <span class="hero-eyebrow"
-                      data-it="UN PAESE, INFINITE MERAVIGLIE"
-                      data-en="ONE COUNTRY, INFINITE WONDERS">
-                    UN PAESE, INFINITE MERAVIGLIE
-                </span>
+                <p class="hero-eyebrow"
+                   data-en="WELCOME TO ITALY"
+                   data-it="BENVENUTI IN ITALIA">
+                    WELCOME TO ITALY
+                </p>
 
                 <h1>
                     ITALY
-                    <span>EXPLORE</span>
                 </h1>
 
-                <p
-                    data-it="Scopri la bellezza, la storia e le meraviglie d'Italia."
-                    data-en="Discover the beauty, history and wonders of Italy.">
-                    Scopri la bellezza, la storia e le meraviglie d'Italia.
-                </p>
+                <h2
+                    data-en="Discover the Beauty of Italy"
+                    data-it="Scopri la Bellezza dell'Italia">
+                    Discover the Beauty of Italy
+                </h2>
 
-                <a href="#destinations" class="hero-button">
-                    <span data-it="ESPLORA L'ITALIA" data-en="EXPLORE ITALY">
-                        ESPLORA L'ITALIA
-                    </span>
-                    <span class="button-arrow">→</span>
-                </a>
-
-            </div>
-
-            <div class="hero-bottom">
-                <span>ITALIA · 42° 50′ N — 12° 50′ E</span>
-                <span>01 / DISCOVER</span>
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT ITALY -->
-
-        <section class="italy-about" id="about">
-
-            <div class="section-label">
-                <span>01</span>
-                <span data-it="SCOPRI IL PAESE" data-en="DISCOVER THE COUNTRY">
-                    SCOPRI IL PAESE
-                </span>
-            </div>
-
-            <div class="about-content">
-
-                <div class="about-heading">
-                    <h2
-                        data-it="L'ITALIA, UNA TERRA DA SCOPRIRE."
-                        data-en="ITALY, A LAND TO DISCOVER.">
-                        L'ITALIA, UNA TERRA DA SCOPRIRE.
-                    </h2>
-                </div>
-
-                <div class="about-description">
-
-                    <p
-                        data-it="Dalle città ricche di storia ai paesaggi naturali più suggestivi, l'Italia custodisce un patrimonio straordinario di arte, cultura e tradizioni."
-                        data-en="From historic cities to breathtaking natural landscapes, Italy holds an extraordinary heritage of art, culture and traditions.">
-                        Dalle città ricche di storia ai paesaggi naturali più suggestivi, l'Italia custodisce un patrimonio straordinario di arte, cultura e tradizioni.
-                    </p>
-
-                    <a href="#destinations" class="text-link">
-                        <span data-it="SCOPRI LE DESTINAZIONI" data-en="DISCOVER DESTINATIONS">
-                            SCOPRI LE DESTINAZIONI
-                        </span>
-                        <span>↗</span>
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- DESTINATIONS -->
-
-        <section class="italy-destinations" id="destinations">
-
-            <div class="section-heading">
-
-                <div>
-                    <span class="section-label">
-                        <span>02</span>
-                        <span data-it="LUOGHI DA ESPLORARE" data-en="PLACES TO EXPLORE">
-                            LUOGHI DA ESPLORARE
-                        </span>
-                    </span>
-
-                    <h2
-                        data-it="LE DESTINAZIONI"
-                        data-en="DESTINATIONS">
-                        LE DESTINAZIONI
-                    </h2>
-                </div>
-
-                <p
-                    data-it="Ogni luogo racconta una storia."
-                    data-en="Every place tells a story.">
-                    Ogni luogo racconta una storia.
+                <p class="hero-description"
+                   data-en="Explore a country shaped by extraordinary landscapes, timeless history and a unique cultural heritage."
+                   data-it="Esplora un paese caratterizzato da paesaggi straordinari, una storia senza tempo e un patrimonio culturale unico.">
+                    Explore a country shaped by extraordinary landscapes,
+                    timeless history and a unique cultural heritage.
                 </p>
 
             </div>
-
-            <div class="destination-preview">
-
-                <a href="#destinations" class="preview-card">
-                    <img
-                        src="assets/images/destinations/Roma.jpg"
-                        alt="Rome"
-                    >
-                    <div class="preview-overlay"></div>
-                    <div class="preview-content">
-                        <span>LA CITTÀ ETERNA</span>
-                        <h3>ROMA</h3>
-                        <span class="preview-arrow">↗</span>
-                    </div>
-                </a>
-
-                <a href="#destinations" class="preview-card">
-                    <img
-                        src="assets/images/destinations/Venezia.jpg"
-                        alt="Venice"
-                    >
-                    <div class="preview-overlay"></div>
-                    <div class="preview-content">
-                        <span>LA CITTÀ SULL'ACQUA</span>
-                        <h3>VENEZIA</h3>
-                        <span class="preview-arrow">↗</span>
-                    </div>
-                </a>
-
-                <a href="#destinations" class="preview-card">
-                    <img
-                        src="assets/images/destinations/Firenze.jpg"
-                        alt="Florence"
-                    >
-                    <div class="preview-overlay"></div>
-                    <div class="preview-content">
-                        <span>LA CULLA DEL RINASCIMENTO</span>
-                        <h3>FIRENZE</h3>
-                        <span class="preview-arrow">↗</span>
-                    </div>
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- EXPERIENCES -->
-
-        <section class="italy-experiences" id="experiences">
-
-            <div class="section-label">
-                <span>03</span>
-                <span data-it="OLTRE LE DESTINAZIONI" data-en="BEYOND DESTINATIONS">
-                    OLTRE LE DESTINAZIONI
-                </span>
-            </div>
-
-            <h2
-                data-it="VIVI L'ESPERIENZA ITALIANA."
-                data-en="EXPERIENCE ITALY.">
-                VIVI L'ESPERIENZA ITALIANA.
-            </h2>
-
-            <p
-                data-it="Arte, natura, cultura e tradizioni: scopri le tante sfaccettature di un Paese straordinario."
-                data-en="Art, nature, culture and traditions: discover the many sides of an extraordinary country.">
-                Arte, natura, cultura e tradizioni: scopri le tante sfaccettature di un Paese straordinario.
-            </p>
 
         </section>
 
     </main>
-
-
-    <!-- FOOTER -->
-
-    <footer class="italy-footer">
-
-        <a href="italy.html" class="italy-logo">
-            <span class="logo-symbol">I</span>
-            <span>ITALY EXPLORE</span>
-        </a>
-
-        <span
-            data-it="SCOPRI L'ITALIA, UN LUOGO ALLA VOLTA."
-            data-en="DISCOVER ITALY, ONE PLACE AT A TIME.">
-            SCOPRI L'ITALIA, UN LUOGO ALLA VOLTA.
-        </span>
-
-        <a href="../index.html" class="europe-link">
-            EUROPE EXPLORE ↗
-        </a>
-
-    </footer>
 
 </body>
 </html>
