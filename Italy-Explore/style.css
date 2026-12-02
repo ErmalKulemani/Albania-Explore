@@ -1,0 +1,858 @@
+
+/* =========================================
+   ITALY EXPLORE - MAIN STYLESHEET
+========================================= */
+
+:root {
+    --italy-bg: #07130e;
+    --italy-panel: #0e2017;
+    --italy-green: #16834a;
+    --italy-green-light: #27a866;
+    --italy-white: #f5f5f0;
+    --italy-muted: #a3afa7;
+    --italy-red: #d94343;
+    --italy-border: rgba(255,255,255,0.10);
+}
+
+/* =========================================
+   GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.italy-page {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background: var(--italy-bg);
+    color: var(--italy-white);
+
+    font-family: "Exo 2", Arial, sans-serif;
+}
+
+.italy-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.italy-page img {
+    display: block;
+    width: 100%;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.italy-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    width: 100%;
+    min-height: 88px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background: rgba(5, 15, 10, 0.78);
+    border-bottom: 1px solid var(--italy-border);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+/* LOGO */
+
+.italy-logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.logo-symbol {
+    width: 30px;
+    height: 30px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--italy-green);
+    border-radius: 4px;
+
+    color: white;
+    font-size: 17px;
+}
+
+/* NAVIGATION */
+
+.italy-nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.italy-nav a {
+    position: relative;
+
+    color: rgba(255,255,255,0.70);
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    transition: color 0.3s ease;
+}
+
+.italy-nav a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--italy-red);
+
+    transition: width 0.3s ease;
+}
+
+.italy-nav a:hover,
+.italy-nav a.active {
+    color: white;
+}
+
+.italy-nav a:hover::after,
+.italy-nav a.active::after {
+    width: 100%;
+}
+
+/* LANGUAGE */
+
+.italy-actions select {
+    padding: 9px 12px;
+
+    background: rgba(14,32,23,0.9);
+    border: 1px solid var(--italy-border);
+    border-radius: 4px;
+
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: border-color 0.3s ease;
+}
+
+.italy-actions select:hover {
+    border-color: var(--italy-green-light);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.italy-hero {
+    position: relative;
+
+    width: 100%;
+    min-height: 760px;
+    height: 100vh;
+    max-height: 1000px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background: #07130e;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    filter: brightness(0.75);
+}
+
+/* HERO OVERLAY */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4,15,9,0.96) 0%,
+            rgba(4,15,9,0.78) 38%,
+            rgba(4,15,9,0.25) 75%,
+            rgba(4,15,9,0.30) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(4,15,9,0.85) 0%,
+            transparent 40%
+        );
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1150px;
+
+    margin: 0 auto;
+    padding: 100px 7% 60px;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+
+    margin-bottom: 25px;
+
+    color: #70d69d;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.hero-content h1 {
+    display: flex;
+    flex-direction: column;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: clamp(65px, 11vw, 145px);
+    font-weight: 900;
+    letter-spacing: -5px;
+    line-height: 0.95;
+}
+
+.hero-content h1 span {
+    color: transparent;
+    -webkit-text-stroke: 1.5px white;
+}
+
+.hero-content p {
+    max-width: 520px;
+
+    margin-top: 30px;
+
+    color: rgba(255,255,255,0.82);
+
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* HERO BUTTON */
+
+.hero-button {
+    width: fit-content;
+
+    margin-top: 38px;
+    padding: 16px 21px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background: var(--italy-green);
+    border: 1px solid var(--italy-green-light);
+    border-radius: 3px;
+
+    color: white;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.hero-button:hover {
+    background: var(--italy-red);
+    border-color: var(--italy-red);
+    transform: translateY(-4px);
+}
+
+.button-arrow {
+    font-size: 18px;
+}
+
+/* HERO BOTTOM */
+
+.hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 7%;
+    right: 7%;
+    z-index: 2;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    color: rgba(255,255,255,0.65);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    color: var(--italy-green-light);
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.section-label > span:first-child {
+    color: var(--italy-red);
+}
+
+/* =========================================
+   ABOUT ITALY
+========================================= */
+
+.italy-about {
+    padding: 115px 9% 120px;
+
+    background: var(--italy-bg);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 90px;
+
+    margin-top: 40px;
+}
+
+.about-heading h2 {
+    max-width: 650px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.about-description {
+    padding-top: 8px;
+}
+
+.about-description p {
+    color: var(--italy-muted);
+
+    font-size: 15px;
+    line-height: 2;
+}
+
+.text-link {
+    width: fit-content;
+
+    margin-top: 35px;
+    padding-bottom: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    border-bottom: 1px solid var(--italy-green);
+
+    color: var(--italy-white);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--italy-green-light);
+    border-color: var(--italy-red);
+}
+
+/* =========================================
+   DESTINATIONS
+========================================= */
+
+.italy-destinations {
+    padding: 105px 7% 120px;
+
+    background: #0a1911;
+
+    border-top: 1px solid var(--italy-border);
+    border-bottom: 1px solid var(--italy-border);
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    margin-top: 17px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: clamp(35px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.section-heading > p {
+    padding-bottom: 7px;
+
+    color: var(--italy-muted);
+
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* DESTINATION PREVIEW */
+
+.destination-preview {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.preview-card {
+    position: relative;
+
+    display: block;
+
+    height: 440px;
+
+    overflow: hidden;
+
+    background: var(--italy-panel);
+    border: 1px solid var(--italy-border);
+    border-radius: 7px;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.preview-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--italy-green-light);
+
+    box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+.preview-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+.preview-card:hover img {
+    transform: scale(1.07);
+}
+
+.preview-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.02) 20%,
+        rgba(3,12,7,0.20) 50%,
+        rgba(3,12,7,0.95) 100%
+    );
+}
+
+.preview-content {
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: 27px;
+}
+
+.preview-content > span:first-child {
+    color: #8cdda9;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.preview-content h3 {
+    margin-top: 10px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 800;
+}
+
+.preview-arrow {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    width: 36px;
+    height: 36px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--italy-green);
+    border-radius: 50%;
+
+    color: white;
+    font-size: 17px;
+
+    transition: background 0.3s ease;
+}
+
+.preview-card:hover .preview-arrow {
+    background: var(--italy-red);
+}
+
+/* =========================================
+   EXPERIENCES
+========================================= */
+
+.italy-experiences {
+    padding: 120px 9%;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(7,19,14,0.98),
+            rgba(12,39,24,0.92)
+        );
+}
+
+.italy-experiences h2 {
+    max-width: 850px;
+
+    margin-top: 35px;
+
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: clamp(35px, 5.5vw, 70px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.italy-experiences p {
+    max-width: 600px;
+
+    margin-top: 25px;
+
+    color: var(--italy-muted);
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.italy-footer {
+    min-height: 110px;
+    padding: 30px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background: #040b07;
+
+    border-top: 1px solid var(--italy-border);
+}
+
+.italy-footer > span {
+    color: var(--italy-muted);
+
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+.europe-link {
+    color: var(--italy-green-light);
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    transition: color 0.3s ease;
+}
+
+.europe-link:hover {
+    color: var(--italy-red);
+}
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .italy-header {
+        padding: 0 4%;
+        gap: 20px;
+    }
+
+    .italy-nav {
+        gap: 17px;
+    }
+
+    .about-content {
+        gap: 45px;
+    }
+
+    .destination-preview {
+        gap: 15px;
+    }
+
+    .preview-card {
+        height: 370px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .italy-header {
+        min-height: 75px;
+        padding: 12px 5%;
+
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .italy-logo {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .logo-symbol {
+        width: 26px;
+        height: 26px;
+        font-size: 14px;
+    }
+
+    .italy-nav {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: space-between;
+        gap: 8px;
+
+        padding-bottom: 8px;
+    }
+
+    .italy-nav a {
+        font-size: 8px;
+        letter-spacing: 0.7px;
+    }
+
+    .italy-actions select {
+        padding: 7px 9px;
+    }
+
+    .italy-hero {
+        min-height: 680px;
+        height: 100vh;
+    }
+
+    .hero-content {
+        padding: 130px 7% 80px;
+    }
+
+    .hero-eyebrow {
+        font-size: 8px;
+        letter-spacing: 2.5px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(52px, 13vw, 85px);
+        letter-spacing: -3px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-bottom {
+        left: 7%;
+        right: 7%;
+        bottom: 22px;
+
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .italy-about {
+        padding: 80px 7%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        margin-top: 30px;
+    }
+
+    .about-heading h2 {
+        font-size: 37px;
+    }
+
+    .about-description p {
+        font-size: 14px;
+    }
+
+    .italy-destinations {
+        padding: 80px 6%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .destination-preview {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .preview-card {
+        height: 390px;
+    }
+
+    .italy-experiences {
+        padding: 85px 7%;
+    }
+
+    .italy-experiences h2 {
+        font-size: 38px;
+    }
+
+    .italy-experiences p {
+        font-size: 14px;
+    }
+
+    .italy-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+
+        padding: 35px 7%;
+    }
+
+    .italy-footer > span {
+        text-align: left;
+        line-height: 1.7;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .italy-nav {
+        gap: 5px;
+    }
+
+    .italy-nav a {
+        font-size: 7px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .about-heading h2,
+    .italy-experiences h2 {
+        font-size: 31px;
+    }
+
+    .preview-card {
+        height: 330px;
+    }
+}
