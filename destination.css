@@ -1,6 +1,6 @@
 
 /* =========================================
-   ALBANIA EXPLORER
+   ALBANIA EXPLORE
    DESTINATION PAGES
 ========================================= */
 
@@ -12,7 +12,7 @@
 }
 
 /* =========================================
-   HEADER - NEW NAVIGATION BAR
+   HEADER
 ========================================= */
 
 .destination-page .site-header {
@@ -87,10 +87,8 @@
 .destination-page .site-header #languageSwitcher {
     background: #111d2e;
     color: #ffffff;
-
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 6px;
-
     padding: 10px 13px;
 
     font-family: "Exo 2", sans-serif;
@@ -105,7 +103,7 @@
 }
 
 /* =========================================
-   HERO - ORIGINAL DESIGN RESTORED
+   HERO
 ========================================= */
 
 .destination-hero {
@@ -229,8 +227,7 @@
 ========================================= */
 
 .destination-overview,
-.destination-attractions,
-.destination-gallery {
+.destination-attractions {
     padding: 55px 8%;
 }
 
@@ -276,6 +273,8 @@
 
     margin: 0;
 }
+
+/* FACTS */
 
 .destination-facts {
     display: grid;
@@ -389,70 +388,6 @@
 }
 
 /* =========================================
-   GALLERY
-========================================= */
-
-.destination-gallery {
-    background: #070b13;
-}
-
-.destination-gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px;
-}
-
-.destination-gallery-grid img {
-    display: block;
-
-    width: 100%;
-    height: 250px;
-
-    object-fit: cover;
-
-    border-radius: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-
-    filter: none;
-    transition: 0.3s ease;
-}
-
-.destination-gallery-grid img:hover {
-    transform: scale(1.02);
-    border-color: #e63946;
-    box-shadow: 0 0 22px rgba(230, 57, 70, 0.2);
-}
-
-/* =========================================
-   EXPLORE MORE
-========================================= */
-
-.destination-explore-more {
-    padding: 55px 20px;
-    text-align: center;
-
-    background:
-        radial-gradient(
-            ellipse at center,
-            rgba(116, 25, 37, 0.2),
-            transparent 65%
-        ),
-        #0b111d;
-}
-
-.destination-explore-more h2 {
-    font-family: "Orbitron", sans-serif;
-    font-size: clamp(25px, 4vw, 38px);
-
-    margin-bottom: 10px;
-}
-
-.destination-explore-more p {
-    color: #aeb8c9;
-    margin-bottom: 20px;
-}
-
-/* =========================================
    FOOTER
 ========================================= */
 
@@ -479,13 +414,11 @@
     }
 
     .destination-overview,
-    .destination-attractions,
-    .destination-gallery {
+    .destination-attractions {
         padding: 45px 6%;
     }
 
-    .attractions-grid,
-    .destination-gallery-grid {
+    .attractions-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
@@ -538,22 +471,12 @@
     }
 
     .destination-facts,
-    .attractions-grid,
-    .destination-gallery-grid {
+    .attractions-grid {
         grid-template-columns: 1fr;
     }
 
-    .destination-gallery-grid img {
-        height: 230px;
-    }
-
     .destination-overview,
-    .destination-attractions,
-    .destination-gallery {
+    .destination-attractions {
         padding: 40px 6%;
-    }
-
-    .destination-explore-more {
-        padding: 40px 18px;
     }
 }
