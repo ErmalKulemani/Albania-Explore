@@ -14,7 +14,7 @@ const destinations = [
             sq: "Zbuloni kryeqytetin plot gjallëri të Shqipërisë."
         },
         category: { en: "CAPITAL CITY", sq: "KRYEQYTET" },
-        image: "assets/images/Tirana Albania.jpg"
+        image: "../assets/images/Tirana Albania.jpg"
     },
     {
         name: "Shkodër",
@@ -25,7 +25,7 @@ const destinations = [
             sq: "Zbuloni një nga qytetet historike më të vjetra të Shqipërisë."
         },
         category: { en: "HISTORY & CULTURE", sq: "HISTORI DHE KULTURË" },
-        image: "assets/images/Shkoder Albania.jpg"
+        image: "../assets/images/Shkoder Albania.jpg"
     },
     {
         name: "Durrës",
@@ -36,7 +36,7 @@ const destinations = [
             sq: "Zbuloni historinë antike dhe plazhet e Adriatikut."
         },
         category: { en: "COASTAL CITY", sq: "QYTET BREGDETAR" },
-        image: "assets/images/Durres Albania.jpg"
+        image: "../assets/images/Durres Albania.jpg"
     },
     {
         name: "Berat",
@@ -47,7 +47,7 @@ const destinations = [
             sq: "Zbuloni qytetin e një mijë dritareve."
         },
         category: { en: "UNESCO HERITAGE", sq: "TRASHËGIMI UNESCO" },
-        image: "assets/images/Berat Albania.jpg"
+        image: "../assets/images/Berat Albania.jpg"
     },
     {
         name: "Gjirokastër",
@@ -58,7 +58,7 @@ const destinations = [
             sq: "Eksploroni qytetin e famshëm të gurtë."
         },
         category: { en: "HISTORIC CITY", sq: "QYTET HISTORIK" },
-        image: "assets/images/Gjirokaster Albania.jpg"
+        image: "../assets/images/Gjirokaster Albania.jpg"
     },
     {
         name: "Vlorë",
@@ -69,7 +69,7 @@ const destinations = [
             sq: "Ku Adriatiku takohet me detin Jon."
         },
         category: { en: "COASTAL CITY", sq: "QYTET BREGDETAR" },
-        image: "assets/images/Vlore Albania.jpg"
+        image: "../assets/images/Vlore Albania.jpg"
     },
     {
         name: "Sarandë",
@@ -80,7 +80,7 @@ const destinations = [
             sq: "Shijoni bukurinë e bregdetit Jon."
         },
         category: { en: "IONIAN COAST", sq: "BREGDETI JON" },
-        image: "assets/images/Sarande Albania.jpg"
+        image: "../assets/images/Sarande Albania.jpg"
     },
     {
         name: "Ksamil",
@@ -91,7 +91,7 @@ const destinations = [
             sq: "Zbuloni ujërat bruz dhe plazhet e bukura."
         },
         category: { en: "BEACH DESTINATION", sq: "DESTINACION PLAZHI" },
-        image: "assets/images/Ksamil Albania.jpg"
+        image: "../assets/images/Ksamil Albania.jpg"
     },
     {
         name: "Krujë",
@@ -102,7 +102,7 @@ const destinations = [
             sq: "Zbuloni vendin e historisë dhe trashëgimisë shqiptare."
         },
         category: { en: "HISTORY & HERITAGE", sq: "HISTORI DHE TRASHËGIMI" },
-        image: "assets/images/Kruje Albania.jpg"
+        image: "../assets/images/Kruje Albania.jpg"
     },
     {
         name: "Theth",
@@ -113,7 +113,7 @@ const destinations = [
             sq: "Përjetoni bukurinë e Alpeve Shqiptare."
         },
         category: { en: "MOUNTAIN ESCAPE", sq: "ARRATISJE NË MALE" },
-        image: "assets/images/Theth Albania.jpg"
+        image: "../assets/images/Theth Albania.jpg"
     },
     {
         name: "Valbonë",
@@ -124,7 +124,7 @@ const destinations = [
             sq: "Eksploroni peizazhe malore mahnitëse."
         },
         category: { en: "NATURAL LANDSCAPE", sq: "PEIZAZH NATYROR" },
-        image: "assets/images/Valbone Albania.jpg"
+        image: "../assets/images/Valbone Albania.jpg"
     },
     {
         name: "Butrint",
@@ -135,7 +135,7 @@ const destinations = [
             sq: "Udhëtoni nëpër shekuj të historisë antike."
         },
         category: { en: "ARCHAEOLOGICAL SITE", sq: "SIT ARKEOLOGJIK" },
-        image: "assets/images/Butrint Albania.jpg"
+        image: "../assets/images/Butrint Albania.jpg"
     }
 ];
 
