@@ -153,7 +153,7 @@ select {
     background: var(--background);
 }
 
-/* HERO BACKGROUND - BRIGHTER IMAGE */
+/* HERO BACKGROUND */
 
 .hero-background {
     position: absolute;
@@ -162,22 +162,21 @@ select {
     background:
         linear-gradient(
             90deg,
-            rgba(5, 10, 19, 0.48) 0%,
-            rgba(5, 10, 19, 0.25) 48%,
-            rgba(5, 10, 19, 0.03) 100%
+            rgba(5, 10, 19, 0.38) 0%,
+            rgba(5, 10, 19, 0.18) 48%,
+            rgba(5, 10, 19, 0.02) 100%
         ),
         linear-gradient(
             0deg,
-            rgba(8, 13, 23, 0.32) 0%,
+            rgba(8, 13, 23, 0.22) 0%,
             transparent 45%
         ),
         url("../assets/images/Sarande Hero.jpg") center 50% / cover no-repeat;
 
-    transform: scale(1.02);
     animation: heroReveal 1.5s ease-out both;
 }
 
-/* LIGHTER OVERLAY */
+/* LIGHT OVERLAY */
 
 .hero-overlay {
     position: absolute;
@@ -185,13 +184,15 @@ select {
 
     background: linear-gradient(
         180deg,
-        rgba(8, 13, 23, 0.08),
+        rgba(8, 13, 23, 0.04),
         transparent 50%,
-        rgba(8, 13, 23, 0.20)
+        rgba(8, 13, 23, 0.14)
     );
 
     pointer-events: none;
 }
+
+/* HERO CONTENT */
 
 .hero-content {
     position: relative;
@@ -284,30 +285,19 @@ select {
     font-size: 17px;
 }
 
-/* LOCATION CAPTION */
-
-.hero-caption {
-    position: absolute;
-    bottom: 45px;
-    right: -25%;
-    color: rgba(255, 255, 255, 0.75);
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-align: right;
-    line-height: 2;
-}
+/* LOCATION CAPTION REMOVED */
 
 /* ANIMATIONS */
 
 @keyframes heroReveal {
     from {
         opacity: 0;
-        transform: scale(1.08);
+        transform: scale(1.02);
     }
 
     to {
         opacity: 1;
-        transform: scale(1.02);
+        transform: scale(1);
     }
 }
 
@@ -346,10 +336,6 @@ select {
 
     .hero-content {
         margin-left: 7%;
-    }
-
-    .hero-caption {
-        right: -10%;
     }
 }
 
@@ -421,15 +407,6 @@ select {
     .hero-description,
     .hero p {
         font-size: 14px;
-    }
-
-    .hero-caption {
-        position: relative;
-        right: auto;
-        bottom: auto;
-        margin-top: 35px;
-        text-align: left;
-        font-size: 9px;
     }
 
     .explore-button {
