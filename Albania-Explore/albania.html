@@ -11,7 +11,6 @@
 
     <title>Albania Explore | Discover the Land of Eagles</title>
 
-    <!-- WEBSITE ICON -->
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="apple-touch-icon" href="../favicon.png">
 
@@ -28,26 +27,30 @@
 
         <a href="#home" class="logo">
             <span class="logo-symbol">✦</span>
-            ALBANIA <span>EXPLORE</span>
+            <span class="logo-name">ALBANIA <span>EXPLORE</span></span>
         </a>
 
-        <div class="header-actions">
+        <nav class="header-actions" aria-label="Main navigation">
 
             <a href="https://ermalkulemani.github.io/Europe-Explore/"
                class="header-europe">
-                ← EUROPE EXPLORE
+                <span class="europe-arrow">←</span>
+                EUROPE EXPLORE
             </a>
 
-            <select id="languageSwitcher" aria-label="Select language">
-                <option value="en">🇬🇧 EN</option>
-                <option value="sq">🇦🇱 SQ</option>
-            </select>
+            <div class="language-container">
+                <select id="languageSwitcher" aria-label="Select language">
+                    <option value="en">🇬🇧 EN</option>
+                    <option value="sq">🇦🇱 SQ</option>
+                </select>
+            </div>
 
             <a href="map.html" class="header-explore">
-                Explore →
+                EXPLORE
+                <span class="button-arrow">→</span>
             </a>
 
-        </div>
+        </nav>
 
     </header>
 
@@ -70,9 +73,7 @@
                     </span>
                 </span>
 
-                <h1>
-                    ALBANIA
-                </h1>
+                <h1>ALBANIA</h1>
 
                 <h2 data-i18n="hero-subtitle">
                     Discover the Land of Eagles
@@ -88,11 +89,6 @@
                     <span data-i18n="explore-button">EXPLORE</span>
                     <span class="button-arrow">→</span>
                 </a>
-
-                <div class="hero-caption">
-                    <span>41°19' N — 19°49' E</span>
-                    <span>EUROPE · BALKANS</span>
-                </div>
 
             </div>
 
