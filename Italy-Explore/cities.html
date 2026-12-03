@@ -6,10 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Discover the most beautiful cities of Italy with Italy Explore.">
+    <meta name="description" content="Discover Italy's most extraordinary cities with Italy Explore.">
     <meta name="theme-color" content="#080D17">
 
-    <title>Discover Italian Cities | Italy Explore</title>
+    <title>Explore Italian Cities | Italy Explore</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="cities.css">
     <script src="main.js" defer></script>
@@ -25,497 +29,342 @@
             <span>ITALY <strong>EXPLORE</strong></span>
         </a>
 
-        <nav class="header-actions">
+        <nav class="main-navigation">
+            <a href="italy.html" data-en="HOME" data-it="HOME">HOME</a>
+            <a href="cities.html" class="active" data-en="EXPLORE" data-it="ESPLORA">EXPLORE</a>
+        </nav>
+
+        <div class="header-actions">
 
             <a href="../index.html" class="back-button"
-               data-en="← EUROPE EXPLORE"
-               data-it="← EUROPE EXPLORE">
-                ← EUROPE EXPLORE
+               data-en="EUROPE EXPLORE ↗"
+               data-it="EUROPE EXPLORE ↗">
+                EUROPE EXPLORE ↗
             </a>
 
             <div class="language-selector">
-
-                <button type="button" class="language-btn active" data-lang="en">
-                    EN
-                </button>
-
-                <button type="button" class="language-btn" data-lang="it">
-                    IT
-                </button>
-
+                <button type="button" class="language-btn active" data-lang="en">EN</button>
+                <button type="button" class="language-btn" data-lang="it">IT</button>
             </div>
 
-            <a href="index.html" class="header-explore"
-               data-en="ITALY HOME →"
-               data-it="HOME ITALIA →">
-                ITALY HOME →
-            </a>
-
-        </nav>
+        </div>
 
     </header>
 
 
-    <!-- MAIN CONTENT -->
+    <!-- MAIN -->
     <main>
 
         <section class="cities-section">
 
             <!-- INTRODUCTION -->
-            <div class="cities-heading">
+            <div class="cities-intro">
 
-                <p class="section-eyebrow"
-                   data-en="DISCOVER ITALY"
-                   data-it="SCOPRI L'ITALIA">
-                    DISCOVER ITALY
-                </p>
+                <div class="intro-main">
 
-                <h1
-                    data-en="Explore Italian Cities"
-                    data-it="Esplora le Città Italiane">
-                    Explore Italian Cities
-                </h1>
+                    <p class="section-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        <span data-en="THE ITALIAN COLLECTION" data-it="LA COLLEZIONE ITALIANA">
+                            THE ITALIAN COLLECTION
+                        </span>
+                    </p>
 
-                <p class="section-description"
-                   data-en="Discover extraordinary destinations, timeless history and the beauty of Italy."
-                   data-it="Scopri destinazioni straordinarie, storia senza tempo e la bellezza dell'Italia.">
-                    Discover extraordinary destinations, timeless history and the beauty of Italy.
-                </p>
+                    <h1 data-en="Discover Italian Cities" data-it="Scopri le Città Italiane">
+                        Discover Italian Cities
+                    </h1>
 
-                <span class="cities-count"
-                      data-en="12 DESTINATIONS"
-                      data-it="12 DESTINAZIONI">
-                    12 DESTINATIONS
-                </span>
+                    <p class="section-description"
+                       data-en="From timeless historic streets to spectacular coastlines, discover the places that make Italy unforgettable."
+                       data-it="Dalle strade storiche senza tempo alle coste spettacolari, scopri i luoghi che rendono l'Italia indimenticabile.">
+                        From timeless historic streets to spectacular coastlines, discover the places that make Italy unforgettable.
+                    </p>
+
+                </div>
+
+                <div class="destination-counter">
+                    <span class="counter-number">12</span>
+                    <span class="counter-label"
+                          data-en="DESTINATIONS"
+                          data-it="DESTINAZIONI">
+                        DESTINATIONS
+                    </span>
+                </div>
 
             </div>
 
 
-            <!-- CITIES SLIDER -->
+            <!-- SLIDER HEADING -->
+            <div class="slider-heading">
+                <span data-en="01 / DESTINATIONS" data-it="01 / DESTINAZIONI">
+                    01 / DESTINATIONS
+                </span>
+
+                <span class="slider-hint"
+                      data-en="SCROLL TO EXPLORE"
+                      data-it="SCORRI PER ESPLORARE">
+                    SCROLL TO EXPLORE
+                </span>
+            </div>
+
+
+            <!-- CITY SLIDER -->
             <div class="cities-container">
 
-                <div class="cities-track">
-
+                <div class="cities-track" id="citiesTrack">
 
                     <!-- ROME -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Rome.jpg"
-                             alt="Rome, Colosseum">
-
+                        <img src="../assets/images/Italy/Rome.jpg" alt="Rome, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">01</span>
+                        <span class="city-category" data-en="CAPITAL CITY" data-it="CAPITALE">CAPITAL CITY</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="CAPITAL CITY"
-                                  data-it="CAPITALE">
-                                CAPITAL CITY
-                            </span>
-
+                            <span class="city-region" data-en="CENTRAL ITALY" data-it="ITALIA CENTRALE">CENTRAL ITALY</span>
                             <h2>Rome</h2>
-
-                            <p
-                                data-en="Discover the Eternal City and its extraordinary history."
-                                data-it="Scopri la Città Eterna e la sua straordinaria storia.">
+                            <p data-en="Discover the Eternal City and its extraordinary history."
+                               data-it="Scopri la Città Eterna e la sua straordinaria storia.">
                                 Discover the Eternal City and its extraordinary history.
                             </p>
-
-                            <a href="city.html?city=rome" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=rome" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- VENICE -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Venice.jpg"
-                             alt="Venice, Grand Canal">
-
+                        <img src="../assets/images/Italy/Venice.jpg" alt="Venice, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">02</span>
+                        <span class="city-category" data-en="CITY OF CANALS" data-it="CITTÀ DEI CANALI">CITY OF CANALS</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="CITY OF CANALS"
-                                  data-it="CITTÀ DEI CANALI">
-                                CITY OF CANALS
-                            </span>
-
+                            <span class="city-region" data-en="NORTHERN ITALY" data-it="ITALIA SETTENTRIONALE">NORTHERN ITALY</span>
                             <h2>Venice</h2>
-
-                            <p
-                                data-en="Explore a magical city built on water."
-                                data-it="Esplora una città magica costruita sull'acqua.">
+                            <p data-en="Explore a magical city built on water."
+                               data-it="Esplora una città magica costruita sull'acqua.">
                                 Explore a magical city built on water.
                             </p>
-
-                            <a href="city.html?city=venice" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=venice" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- FLORENCE -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Florence.jpg"
-                             alt="Florence Cathedral">
-
+                        <img src="../assets/images/Italy/Florence.jpg" alt="Florence, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">03</span>
+                        <span class="city-category" data-en="ART & CULTURE" data-it="ARTE E CULTURA">ART & CULTURE</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="ART & CULTURE"
-                                  data-it="ARTE E CULTURA">
-                                ART & CULTURE
-                            </span>
-
+                            <span class="city-region" data-en="TUSCANY" data-it="TOSCANA">TUSCANY</span>
                             <h2>Florence</h2>
-
-                            <p
-                                data-en="Experience the birthplace of the Renaissance."
-                                data-it="Vivi la città simbolo del Rinascimento.">
+                            <p data-en="Experience the birthplace of the Renaissance."
+                               data-it="Vivi la città simbolo del Rinascimento.">
                                 Experience the birthplace of the Renaissance.
                             </p>
-
-                            <a href="city.html?city=florence" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=florence" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- MILAN -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Milan.jpg"
-                             alt="Milan Cathedral">
-
+                        <img src="../assets/images/Italy/Milan.jpg" alt="Milan, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">04</span>
+                        <span class="city-category" data-en="FASHION & DESIGN" data-it="MODA E DESIGN">FASHION & DESIGN</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="FASHION & DESIGN"
-                                  data-it="MODA E DESIGN">
-                                FASHION & DESIGN
-                            </span>
-
+                            <span class="city-region" data-en="LOMBARDY" data-it="LOMBARDIA">LOMBARDY</span>
                             <h2>Milan</h2>
-
-                            <p
-                                data-en="Discover Italian style, architecture and innovation."
-                                data-it="Scopri lo stile italiano, l'architettura e l'innovazione.">
+                            <p data-en="Discover Italian style, architecture and innovation."
+                               data-it="Scopri lo stile italiano, l'architettura e l'innovazione.">
                                 Discover Italian style, architecture and innovation.
                             </p>
-
-                            <a href="city.html?city=milan" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=milan" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- NAPLES -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Naples.jpg"
-                             alt="Naples and Mount Vesuvius">
-
+                        <img src="../assets/images/Italy/Naples.jpg" alt="Naples, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">05</span>
+                        <span class="city-category" data-en="HISTORY & TRADITION" data-it="STORIA E TRADIZIONE">HISTORY & TRADITION</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="HISTORY & TRADITION"
-                                  data-it="STORIA E TRADIZIONE">
-                                HISTORY & TRADITION
-                            </span>
-
+                            <span class="city-region" data-en="SOUTHERN ITALY" data-it="ITALIA MERIDIONALE">SOUTHERN ITALY</span>
                             <h2>Naples</h2>
-
-                            <p
-                                data-en="Discover a vibrant city full of culture and traditions."
-                                data-it="Scopri una città vivace ricca di cultura e tradizioni.">
+                            <p data-en="Discover a vibrant city full of culture and traditions."
+                               data-it="Scopri una città vivace ricca di cultura e tradizioni.">
                                 Discover a vibrant city full of culture and traditions.
                             </p>
-
-                            <a href="city.html?city=naples" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=naples" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- PISA -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Pisa.jpg"
-                             alt="Leaning Tower of Pisa">
-
+                        <img src="../assets/images/Italy/Pisa.jpg" alt="Pisa, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">06</span>
+                        <span class="city-category" data-en="ICONIC LANDMARKS" data-it="MONUMENTI ICONICI">ICONIC LANDMARKS</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="ICONIC LANDMARKS"
-                                  data-it="MONUMENTI ICONICI">
-                                ICONIC LANDMARKS
-                            </span>
-
+                            <span class="city-region" data-en="TUSCANY" data-it="TOSCANA">TUSCANY</span>
                             <h2>Pisa</h2>
-
-                            <p
-                                data-en="Visit one of Italy's most recognizable landmarks."
-                                data-it="Visita uno dei monumenti più riconoscibili d'Italia.">
+                            <p data-en="Visit one of Italy's most recognizable landmarks."
+                               data-it="Visita uno dei monumenti più riconoscibili d'Italia.">
                                 Visit one of Italy's most recognizable landmarks.
                             </p>
-
-                            <a href="city.html?city=pisa" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=pisa" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- VERONA -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Verona.jpg"
-                             alt="Verona Arena">
-
+                        <img src="../assets/images/Italy/Verona.jpg" alt="Verona, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">07</span>
+                        <span class="city-category" data-en="ROMANTIC CITY" data-it="CITTÀ ROMANTICA">ROMANTIC CITY</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="ROMANTIC CITY"
-                                  data-it="CITTÀ ROMANTICA">
-                                ROMANTIC CITY
-                            </span>
-
+                            <span class="city-region" data-en="VENETO" data-it="VENETO">VENETO</span>
                             <h2>Verona</h2>
-
-                            <p
-                                data-en="Explore a city of romance, history and beautiful architecture."
-                                data-it="Esplora una città di romanticismo, storia e splendida architettura.">
+                            <p data-en="Explore a city of romance, history and beautiful architecture."
+                               data-it="Esplora una città di romanticismo, storia e splendida architettura.">
                                 Explore a city of romance, history and beautiful architecture.
                             </p>
-
-                            <a href="city.html?city=verona" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=verona" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- BOLOGNA -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Bologna.jpg"
-                             alt="Bologna historic city centre">
-
+                        <img src="../assets/images/Italy/Bologna.jpg" alt="Bologna, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">08</span>
+                        <span class="city-category" data-en="FOOD & CULTURE" data-it="GASTRONOMIA E CULTURA">FOOD & CULTURE</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="FOOD & CULTURE"
-                                  data-it="GASTRONOMIA E CULTURA">
-                                FOOD & CULTURE
-                            </span>
-
+                            <span class="city-region" data-en="EMILIA-ROMAGNA" data-it="EMILIA-ROMAGNA">EMILIA-ROMAGNA</span>
                             <h2>Bologna</h2>
-
-                            <p
-                                data-en="Discover historic porticoes and renowned Italian cuisine."
-                                data-it="Scopri i portici storici e la rinomata cucina italiana.">
+                            <p data-en="Discover historic porticoes and renowned Italian cuisine."
+                               data-it="Scopri i portici storici e la rinomata cucina italiana.">
                                 Discover historic porticoes and renowned Italian cuisine.
                             </p>
-
-                            <a href="city.html?city=bologna" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=bologna" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- TURIN -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Turin.jpg"
-                             alt="Turin and Mole Antonelliana">
-
+                        <img src="../assets/images/Italy/Turin.jpg" alt="Turin, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">09</span>
+                        <span class="city-category" data-en="ROYAL HERITAGE" data-it="PATRIMONIO REALE">ROYAL HERITAGE</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="ROYAL HERITAGE"
-                                  data-it="PATRIMONIO REALE">
-                                ROYAL HERITAGE
-                            </span>
-
+                            <span class="city-region" data-en="PIEDMONT" data-it="PIEMONTE">PIEDMONT</span>
                             <h2>Turin</h2>
-
-                            <p
-                                data-en="Experience elegant squares, palaces and historic cafés."
-                                data-it="Scopri piazze eleganti, palazzi e caffè storici.">
+                            <p data-en="Experience elegant squares, palaces and historic cafés."
+                               data-it="Scopri piazze eleganti, palazzi e caffè storici.">
                                 Experience elegant squares, palaces and historic cafés.
                             </p>
-
-                            <a href="city.html?city=turin" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=turin" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- GENOA -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Genoa.jpg"
-                             alt="Genoa old harbour">
-
+                        <img src="../assets/images/Italy/Genoa.jpg" alt="Genoa, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">10</span>
+                        <span class="city-category" data-en="COASTAL CITY" data-it="CITTÀ COSTIERA">COASTAL CITY</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="COASTAL CITY"
-                                  data-it="CITTÀ COSTIERA">
-                                COASTAL CITY
-                            </span>
-
+                            <span class="city-region" data-en="LIGURIA" data-it="LIGURIA">LIGURIA</span>
                             <h2>Genoa</h2>
-
-                            <p
-                                data-en="Discover maritime history and the charm of the Ligurian coast."
-                                data-it="Scopri la storia marittima e il fascino della costa ligure.">
+                            <p data-en="Discover maritime history and the charm of the Ligurian coast."
+                               data-it="Scopri la storia marittima e il fascino della costa ligure.">
                                 Discover maritime history and the charm of the Ligurian coast.
                             </p>
-
-                            <a href="city.html?city=genoa" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=genoa" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- PALERMO -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Palermo.jpg"
-                             alt="Palermo Cathedral">
-
+                        <img src="../assets/images/Italy/Palermo.jpg" alt="Palermo, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">11</span>
+                        <span class="city-category" data-en="SICILIAN CULTURE" data-it="CULTURA SICILIANA">SICILIAN CULTURE</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="SICILIAN CULTURE"
-                                  data-it="CULTURA SICILIANA">
-                                SICILIAN CULTURE
-                            </span>
-
+                            <span class="city-region" data-en="SICILY" data-it="SICILIA">SICILY</span>
                             <h2>Palermo</h2>
-
-                            <p
-                                data-en="Explore the unique heritage and atmosphere of Sicily."
-                                data-it="Esplora il patrimonio e l'atmosfera unica della Sicilia.">
+                            <p data-en="Explore the unique heritage and atmosphere of Sicily."
+                               data-it="Esplora il patrimonio e l'atmosfera unica della Sicilia.">
                                 Explore the unique heritage and atmosphere of Sicily.
                             </p>
-
-                            <a href="city.html?city=palermo" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=palermo" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
-
 
                     <!-- CAGLIARI -->
                     <article class="city-card">
-
-                        <img src="../assets/images/Italy/Cagliari.jpg"
-                             alt="Cagliari and the Sardinian coast">
-
+                        <img src="../assets/images/Italy/Cagliari.jpg" alt="Cagliari, Italy">
                         <div class="city-overlay"></div>
 
+                        <span class="city-index">12</span>
+                        <span class="city-category" data-en="SARDINIAN COAST" data-it="COSTA SARDA">SARDINIAN COAST</span>
+
                         <div class="city-content">
-
-                            <span class="city-category"
-                                  data-en="SARDINIAN COAST"
-                                  data-it="COSTA SARDA">
-                                SARDINIAN COAST
-                            </span>
-
+                            <span class="city-region" data-en="SARDINIA" data-it="SARDEGNA">SARDINIA</span>
                             <h2>Cagliari</h2>
-
-                            <p
-                                data-en="Discover the beauty of Sardinia, between sea and history."
-                                data-it="Scopri la bellezza della Sardegna, tra mare e storia.">
+                            <p data-en="Discover the beauty of Sardinia, between sea and history."
+                               data-it="Scopri la bellezza della Sardegna, tra mare e storia.">
                                 Discover the beauty of Sardinia, between sea and history.
                             </p>
-
-                            <a href="city.html?city=cagliari" class="discover-button"
-                               data-en="DISCOVER →"
-                               data-it="SCOPRI →">
-                                DISCOVER →
-                            </a>
-
+                            <a href="city.html?city=cagliari" class="discover-button" data-en="DISCOVER" data-it="SCOPRI">DISCOVER <span>→</span></a>
                         </div>
-
                     </article>
 
+                </div>
+
+            </div>
+
+
+            <!-- SLIDER CONTROLS -->
+            <div class="slider-controls">
+
+                <div class="slider-progress">
+                    <span class="progress-track">
+                        <span class="progress-bar" id="progressBar"></span>
+                    </span>
+
+                    <span class="progress-label" id="progressLabel">01 / 12</span>
+                </div>
+
+                <div class="slider-arrows">
+
+                    <button type="button" class="slider-arrow" id="prevCity" aria-label="Previous cities">
+                        ←
+                    </button>
+
+                    <button type="button" class="slider-arrow" id="nextCity" aria-label="Next cities">
+                        →
+                    </button>
 
                 </div>
 
@@ -524,6 +373,55 @@
         </section>
 
     </main>
+
+
+    <!-- SLIDER FUNCTIONALITY -->
+    <script>
+        const track = document.getElementById("citiesTrack");
+        const progressBar = document.getElementById("progressBar");
+        const progressLabel = document.getElementById("progressLabel");
+
+        const previousButton = document.getElementById("prevCity");
+        const nextButton = document.getElementById("nextCity");
+
+        function updateSlider() {
+            const maxScroll = track.scrollWidth - track.clientWidth;
+            const currentScroll = track.scrollLeft;
+
+            const progress = maxScroll > 0
+                ? currentScroll / maxScroll
+                : 0;
+
+            progressBar.style.width = `${Math.max(8, progress * 100)}%`;
+
+            const currentCard = Math.min(
+                12,
+                Math.floor(currentScroll / (track.querySelector(".city-card").offsetWidth + 22)) + 1
+            );
+
+            progressLabel.textContent =
+                `${String(currentCard).padStart(2, "0")} / 12`;
+        }
+
+        nextButton.addEventListener("click", () => {
+            track.scrollBy({
+                left: track.clientWidth * 0.75,
+                behavior: "smooth"
+            });
+        });
+
+        previousButton.addEventListener("click", () => {
+            track.scrollBy({
+                left: -track.clientWidth * 0.75,
+                behavior: "smooth"
+            });
+        });
+
+        track.addEventListener("scroll", updateSlider);
+        window.addEventListener("resize", updateSlider);
+
+        updateSlider();
+    </script>
 
 </body>
 </html>
