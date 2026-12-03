@@ -6,10 +6,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Discover Italy with Italy Explore.">
+    <meta name="description" content="Discover Italy. Explore its cities, landscapes, history and culture with Italy Explore.">
     <meta name="theme-color" content="#080D17">
 
     <title>Italy Explore | Discover Italy</title>
+
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <link rel="apple-touch-icon" href="../favicon.png">
 
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
@@ -24,28 +27,34 @@
             <span>ITALY <strong>EXPLORE</strong></span>
         </a>
 
-        <nav class="header-actions">
+        <nav class="header-actions" aria-label="Main navigation">
 
             <a href="../index.html" class="back-button"
-               data-en="← EUROPE EXPLORE"
-               data-it="← EUROPE EXPLORE">
-                ← EUROPE EXPLORE
+               data-en="EUROPE EXPLORE"
+               data-it="EUROPE EXPLORE">
+                <span class="back-arrow">←</span>
+                EUROPE EXPLORE
             </a>
 
             <div class="language-selector">
+
                 <button type="button" class="language-btn active" data-lang="en">
-                    EN
+                    ENG
                 </button>
 
                 <button type="button" class="language-btn" data-lang="it">
                     IT
                 </button>
+
+                <span class="language-arrow">⌄</span>
+
             </div>
 
             <a href="cities.html" class="header-explore"
-               data-en="Explore →"
-               data-it="Esplora →">
-                Explore →
+               data-en="EXPLORE"
+               data-it="ESPLORA">
+                EXPLORE
+                <span class="button-arrow">→</span>
             </a>
 
         </nav>
@@ -57,11 +66,13 @@
         <section class="hero" id="home">
 
             <div class="hero-background">
+
                 <img
                     src="../assets/images/Italy Panorama.png"
                     alt="Panoramic view of Italy"
                     class="hero-image"
                 >
+
             </div>
 
             <div class="hero-overlay"></div>
@@ -90,9 +101,10 @@
                 </p>
 
                 <a href="cities.html" class="hero-button"
-                   data-en="EXPLORE →"
-                   data-it="ESPLORA →">
-                    EXPLORE →
+                   data-en="EXPLORE"
+                   data-it="ESPLORA">
+                    EXPLORE
+                    <span class="button-arrow">→</span>
                 </a>
 
             </div>
