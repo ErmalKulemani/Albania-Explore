@@ -153,6 +153,8 @@ select {
     background: var(--background);
 }
 
+/* HERO BACKGROUND - BRIGHTER IMAGE */
+
 .hero-background {
     position: absolute;
     inset: 0;
@@ -160,20 +162,22 @@ select {
     background:
         linear-gradient(
             90deg,
-            rgba(5, 10, 19, 0.88) 0%,
-            rgba(5, 10, 19, 0.55) 48%,
-            rgba(5, 10, 19, 0.12) 100%
+            rgba(5, 10, 19, 0.48) 0%,
+            rgba(5, 10, 19, 0.25) 48%,
+            rgba(5, 10, 19, 0.03) 100%
         ),
         linear-gradient(
             0deg,
-            rgba(8, 13, 23, 0.8) 0%,
-            transparent 35%
+            rgba(8, 13, 23, 0.32) 0%,
+            transparent 45%
         ),
-       url("../assets/images/Sarande Hero.jpg") center 50% / cover no-repeat;
+        url("../assets/images/Sarande Hero.jpg") center 50% / cover no-repeat;
 
     transform: scale(1.02);
     animation: heroReveal 1.5s ease-out both;
 }
+
+/* LIGHTER OVERLAY */
 
 .hero-overlay {
     position: absolute;
@@ -181,9 +185,9 @@ select {
 
     background: linear-gradient(
         180deg,
-        rgba(8, 13, 23, 0.2),
-        transparent 45%,
-        rgba(8, 13, 23, 0.55)
+        rgba(8, 13, 23, 0.08),
+        transparent 50%,
+        rgba(8, 13, 23, 0.20)
     );
 
     pointer-events: none;
