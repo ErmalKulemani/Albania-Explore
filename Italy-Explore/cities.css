@@ -1,30 +1,22 @@
 
 /* =========================================
    ITALY EXPLORE
-   CITIES PAGE
-========================================= */
-
-/* GOOGLE FONTS */
-@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap');
-
-
-/* =========================================
-   ROOT
+   PREMIUM CITIES EXPERIENCE
 ========================================= */
 
 :root {
-    --italy-bg: #080d17;
-    --italy-panel: #101a29;
-    --italy-white: #f5f5f2;
-    --italy-muted: #aeb8c5;
+    --bg: #080d17;
+    --panel: #101a29;
+    --white: #f5f5f2;
+    --muted: #9daaba;
 
-    --italy-green: #159447;
-    --italy-red: #df243b;
+    --green: #159447;
+    --green-light: #70d69a;
+    --red: #df243b;
 
     --font-main: 'Exo 2', sans-serif;
     --font-title: 'Orbitron', sans-serif;
 }
-
 
 * {
     margin: 0;
@@ -32,26 +24,22 @@
     box-sizing: border-box;
 }
 
-
 html {
     scroll-behavior: smooth;
 }
 
-
 body {
     min-height: 100vh;
-    background: var(--italy-bg);
-    color: var(--italy-white);
-    font-family: var(--font-main);
     overflow-x: hidden;
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font-main);
 }
-
 
 a {
     color: inherit;
     text-decoration: none;
 }
-
 
 button {
     font-family: inherit;
@@ -63,123 +51,133 @@ button {
 ========================================= */
 
 .site-header {
+    height: 82px;
     width: 100%;
-    min-height: 76px;
-    padding: 0 6%;
+    padding: 0 5.2%;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
 
-    background: rgba(8, 13, 23, 0.96);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-
     position: relative;
     z-index: 20;
 
-    animation: headerReveal 0.8s ease both;
-}
+    background: rgba(8, 13, 23, 0.97);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
 
+    animation: headerReveal .8s ease both;
+}
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 11px;
+    gap: 12px;
+
+    white-space: nowrap;
 
     font-family: var(--font-title);
     font-size: 17px;
     font-weight: 600;
     letter-spacing: 1.5px;
-
-    white-space: nowrap;
 }
-
 
 .logo-symbol {
-    color: var(--italy-green);
-    font-size: 25px;
+    font-size: 26px;
+    color: var(--green);
+    text-shadow: 0 0 18px rgba(21,148,71,.4);
 }
-
 
 .logo strong {
-    color: var(--italy-red);
-    font-weight: 700;
+    color: var(--red);
 }
 
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.main-navigation a {
+    position: relative;
+
+    color: #929eaf;
+    font-family: var(--font-title);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    transition: color .3s ease;
+}
+
+.main-navigation a:hover,
+.main-navigation a.active {
+    color: var(--green-light);
+}
+
+.main-navigation a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(90deg, var(--green), var(--white), var(--red));
+}
 
 .header-actions {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 22px;
 }
-
-
-.back-button,
-.header-explore {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.3px;
-
-    transition: color 0.3s ease;
-}
-
 
 .back-button {
-    color: var(--italy-muted);
-}
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
 
+    transition: color .3s ease;
+}
 
 .back-button:hover {
-    color: var(--italy-white);
+    color: var(--white);
 }
-
-
-.header-explore {
-    color: var(--italy-green);
-}
-
-
-.header-explore:hover {
-    color: #7cdda0;
-}
-
 
 .language-selector {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
 
     padding: 4px;
 
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 30px;
+    background: #111c2c;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 7px;
 }
-
 
 .language-btn {
     width: 34px;
     height: 29px;
 
     border: none;
-    border-radius: 20px;
+    border-radius: 4px;
 
     background: transparent;
-    color: var(--italy-muted);
+    color: #9daaba;
 
     font-size: 10px;
-    font-weight: 700;
+    font-weight: 800;
 
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: .3s ease;
 }
-
 
 .language-btn.active {
-    background: var(--italy-green);
+    background: linear-gradient(135deg, var(--green), #087637);
     color: white;
 }
-
 
 .language-btn:hover:not(.active) {
     color: white;
@@ -187,225 +185,309 @@ button {
 
 
 /* =========================================
-   CITIES SECTION
+   MAIN BACKGROUND
 ========================================= */
 
 .cities-section {
-    min-height: calc(100vh - 76px);
-    padding: 65px 0 75px;
+    min-height: calc(100vh - 82px);
+    padding: 53px 0 65px;
 
     position: relative;
     overflow: hidden;
 
     background:
-        radial-gradient(
-            ellipse at 5% 10%,
-            rgba(21, 148, 71, 0.09),
-            transparent 35%
-        ),
-        radial-gradient(
-            ellipse at 95% 85%,
-            rgba(223, 36, 59, 0.07),
-            transparent 35%
-        ),
-        var(--italy-bg);
+        radial-gradient(ellipse at 0% 15%, rgba(21,148,71,.09), transparent 35%),
+        radial-gradient(ellipse at 100% 85%, rgba(223,36,59,.08), transparent 35%),
+        #080d17;
+}
+
+.cities-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(21,148,71,.5),
+        rgba(255,255,255,.3),
+        rgba(223,36,59,.5),
+        transparent
+    );
 }
 
 
 /* =========================================
-   HEADING
+   INTRODUCTION
 ========================================= */
 
-.cities-heading {
-    width: 88%;
-    max-width: 1500px;
+.cities-intro {
+    width: 89.6%;
+    max-width: 1600px;
     margin: 0 auto 43px;
 
-    text-align: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
 
-    animation: revealUp 0.9s ease 0.15s both;
+    animation: revealUp .9s ease both;
 }
 
+.intro-main {
+    max-width: 850px;
+}
 
 .section-eyebrow {
-    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 
-    color: var(--italy-green);
+    margin-bottom: 18px;
 
+    color: var(--green-light);
     font-family: var(--font-title);
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
 }
 
+.eyebrow-line {
+    width: 28px;
+    height: 2px;
 
-.cities-heading h1 {
-    margin-bottom: 14px;
+    background: linear-gradient(90deg, var(--green), var(--white), var(--red));
+}
 
-    color: var(--italy-white);
+.cities-intro h1 {
+    margin-bottom: 17px;
 
+    color: var(--white);
     font-family: var(--font-title);
-    font-size: clamp(29px, 4vw, 48px);
+    font-size: clamp(30px, 3.2vw, 45px);
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: -.8px;
+    line-height: 1.2;
 }
-
 
 .section-description {
-    max-width: 650px;
-    margin: 0 auto;
+    max-width: 720px;
 
-    color: var(--italy-muted);
-
+    color: #9daaba;
     font-size: 15px;
-    line-height: 1.7;
+    font-weight: 400;
+    line-height: 1.8;
 }
 
+.destination-counter {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
 
-.cities-count {
-    display: inline-block;
-    margin-top: 21px;
+    flex-shrink: 0;
+    padding-bottom: 5px;
+}
 
-    color: rgba(245, 245, 242, 0.7);
-
-    font-size: 10px;
+.counter-number {
+    color: var(--white);
+    font-family: var(--font-title);
+    font-size: 32px;
     font-weight: 700;
+}
+
+.counter-label {
+    color: #8e9aab;
+    font-family: var(--font-title);
+    font-size: 9px;
+    font-weight: 600;
     letter-spacing: 2.5px;
 }
 
 
 /* =========================================
-   CITIES HORIZONTAL SLIDER
+   SLIDER HEADING
+========================================= */
+
+.slider-heading {
+    width: 89.6%;
+    max-width: 1600px;
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: var(--red);
+    font-family: var(--font-title);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.slider-hint {
+    color: #718094;
+    font-size: 8px;
+    letter-spacing: 1.8px;
+}
+
+
+/* =========================================
+   HORIZONTAL CITY SLIDER
 ========================================= */
 
 .cities-container {
+    width: 89.6%;
+    max-width: 1600px;
+    margin: 0 auto;
+
+    overflow: visible;
+}
+
+.cities-track {
     width: 100%;
-    padding: 8px 6% 25px;
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+
+    padding: 5px 1px 17px;
 
     overflow-x: auto;
     overflow-y: hidden;
 
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
-
     scrollbar-width: thin;
-    scrollbar-color: var(--italy-green) rgba(255, 255, 255, 0.08);
+    scrollbar-color: var(--red) #172234;
 }
 
-
-.cities-container::-webkit-scrollbar {
-    height: 6px;
+.cities-track::-webkit-scrollbar {
+    height: 7px;
 }
 
-
-.cities-container::-webkit-scrollbar-track {
-    background: rgba(255, 255, 255, 0.07);
-    border-radius: 10px;
+.cities-track::-webkit-scrollbar-track {
+    background: #172234;
+    border-radius: 20px;
 }
 
-
-.cities-container::-webkit-scrollbar-thumb {
+.cities-track::-webkit-scrollbar-thumb {
     background: linear-gradient(
         90deg,
-        var(--italy-green),
-        var(--italy-white),
-        var(--italy-red)
+        var(--green),
+        #f2f2ed,
+        var(--red)
     );
-
-    border-radius: 10px;
+    border-radius: 20px;
 }
 
-
-.cities-track {
-    width: max-content;
-
-    display: flex;
-    align-items: stretch;
-    gap: 22px;
+.cities-track::-webkit-scrollbar-thumb:hover {
+    filter: brightness(1.2);
 }
 
 
 /* =========================================
-   CITY CARD
+   CITY CARDS
 ========================================= */
 
 .city-card {
-    width: 265px;
-    height: 405px;
-
-    flex-shrink: 0;
-
     position: relative;
+    isolation: isolate;
+
+    width: 295px;
+    height: 465px;
+
+    flex: 0 0 295px;
     overflow: hidden;
 
-    border: 1px solid rgba(255, 255, 255, 0.13);
-    border-radius: 9px;
-
-    background: var(--italy-panel);
+    background: var(--panel);
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 13px;
 
     scroll-snap-align: start;
 
-    isolation: isolate;
+    box-shadow: 0 15px 40px rgba(0,0,0,.25);
 
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-
-    animation: cardReveal 0.8s ease both;
+    animation: cardReveal .8s ease both;
 
     transition:
-        transform 0.45s ease,
-        border-color 0.45s ease,
-        box-shadow 0.45s ease;
+        transform .45s ease,
+        border-color .45s ease,
+        box-shadow .45s ease;
 }
 
+.city-card:nth-child(1) { animation-delay: .08s; }
+.city-card:nth-child(2) { animation-delay: .13s; }
+.city-card:nth-child(3) { animation-delay: .18s; }
+.city-card:nth-child(4) { animation-delay: .23s; }
+.city-card:nth-child(5) { animation-delay: .28s; }
+.city-card:nth-child(6) { animation-delay: .33s; }
+.city-card:nth-child(7) { animation-delay: .38s; }
+.city-card:nth-child(8) { animation-delay: .43s; }
+.city-card:nth-child(9) { animation-delay: .48s; }
+.city-card:nth-child(10) { animation-delay: .53s; }
+.city-card:nth-child(11) { animation-delay: .58s; }
+.city-card:nth-child(12) { animation-delay: .63s; }
 
-.city-card:nth-child(1) { animation-delay: 0.10s; }
-.city-card:nth-child(2) { animation-delay: 0.16s; }
-.city-card:nth-child(3) { animation-delay: 0.22s; }
-.city-card:nth-child(4) { animation-delay: 0.28s; }
-.city-card:nth-child(5) { animation-delay: 0.34s; }
-.city-card:nth-child(6) { animation-delay: 0.40s; }
-.city-card:nth-child(7) { animation-delay: 0.46s; }
-.city-card:nth-child(8) { animation-delay: 0.52s; }
-.city-card:nth-child(9) { animation-delay: 0.58s; }
-.city-card:nth-child(10) { animation-delay: 0.64s; }
-.city-card:nth-child(11) { animation-delay: 0.70s; }
-.city-card:nth-child(12) { animation-delay: 0.76s; }
+.city-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 3;
 
+    width: 100%;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        var(--green) 0%,
+        var(--white) 50%,
+        var(--red) 100%
+    );
+
+    opacity: .8;
+}
 
 .city-card:hover {
-    transform: translateY(-9px);
+    transform: translateY(-7px);
 
-    border-color: rgba(21, 148, 71, 0.65);
+    border-color: rgba(255,255,255,.38);
 
     box-shadow:
-        0 22px 50px rgba(0, 0, 0, 0.42),
-        0 0 22px rgba(21, 148, 71, 0.09);
+        0 25px 55px rgba(0,0,0,.5),
+        0 0 22px rgba(21,148,71,.12);
 }
 
 
 /* =========================================
-   CITY IMAGE
+   CARD IMAGE
 ========================================= */
 
 .city-card img {
-    width: 100%;
-    height: 100%;
-
     position: absolute;
     inset: 0;
     z-index: -2;
 
+    width: 100%;
+    height: 100%;
+
     object-fit: cover;
     object-position: center;
 
+    transform: scale(1.01);
+
     transition:
-        transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
-        filter 0.8s ease;
+        transform 1s cubic-bezier(.2,.7,.2,1),
+        filter .7s ease;
 }
 
-
 .city-card:hover img {
-    transform: scale(1.07);
+    transform: scale(1.09);
+    filter: saturate(1.13);
 }
 
 
@@ -420,243 +502,445 @@ button {
 
     background: linear-gradient(
         to top,
-        rgba(3, 8, 14, 0.96) 0%,
-        rgba(3, 8, 14, 0.78) 27%,
-        rgba(3, 8, 14, 0.20) 65%,
-        rgba(3, 8, 14, 0.05) 100%
+        rgba(3,8,14,.98) 0%,
+        rgba(3,8,14,.89) 22%,
+        rgba(3,8,14,.52) 48%,
+        rgba(3,8,14,.10) 78%,
+        rgba(3,8,14,.12) 100%
     );
 
-    transition: background 0.4s ease;
+    transition: background .5s ease;
 }
-
 
 .city-card:hover .city-overlay {
     background: linear-gradient(
         to top,
-        rgba(3, 8, 14, 0.97) 0%,
-        rgba(3, 8, 14, 0.76) 30%,
-        rgba(3, 8, 14, 0.15) 70%,
-        rgba(3, 8, 14, 0.03) 100%
+        rgba(3,8,14,.99) 0%,
+        rgba(3,8,14,.86) 25%,
+        rgba(3,8,14,.40) 58%,
+        rgba(3,8,14,.08) 100%
     );
 }
 
 
 /* =========================================
-   CITY CONTENT
+   CARD NUMBER
+========================================= */
+
+.city-index {
+    position: absolute;
+    top: 20px;
+    right: 19px;
+    z-index: 2;
+
+    color: rgba(255,255,255,.85);
+    font-family: var(--font-title);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    text-shadow: 0 2px 8px rgba(0,0,0,.5);
+}
+
+
+/* =========================================
+   CATEGORY BADGE
+========================================= */
+
+.city-category {
+    position: absolute;
+    top: 19px;
+    left: 17px;
+    z-index: 2;
+
+    max-width: 78%;
+    padding: 10px 13px;
+
+    color: white;
+    background: rgba(8,13,23,.82);
+    border: 1px solid rgba(255,255,255,.17);
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+
+    font-family: var(--font-title);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.3;
+}
+
+
+/* =========================================
+   CARD CONTENT
 ========================================= */
 
 .city-content {
-    width: 100%;
-    padding: 25px 22px;
-
     position: absolute;
     left: 0;
     bottom: 0;
+    z-index: 2;
+
+    width: 100%;
+    padding: 25px 21px 20px;
 
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 }
 
+.city-region {
+    margin-bottom: 10px;
 
-.city-category {
-    display: inline-block;
-    margin-bottom: 12px;
-
-    color: #8fe0aa;
-
+    color: var(--green-light);
     font-family: var(--font-title);
     font-size: 8px;
     font-weight: 700;
     letter-spacing: 2px;
-    line-height: 1.5;
 }
-
 
 .city-content h2 {
-    margin-bottom: 9px;
+    margin-bottom: 10px;
 
     color: white;
-
     font-family: var(--font-title);
-    font-size: 24px;
+    font-size: 27px;
     font-weight: 700;
-    letter-spacing: 0.5px;
+    letter-spacing: -.5px;
+    line-height: 1.2;
+
+    text-shadow: 0 3px 15px rgba(0,0,0,.45);
 }
 
-
 .city-content p {
-    min-height: 47px;
-    margin-bottom: 20px;
+    min-height: 49px;
+    margin-bottom: 18px;
 
-    color: rgba(255, 255, 255, 0.82);
-
+    color: rgba(255,255,255,.86);
     font-size: 12px;
     font-weight: 400;
-    line-height: 1.55;
+    line-height: 1.65;
 }
 
 
 /* =========================================
-   DISCOVER BUTTON
+   DISCOVER LINK
 ========================================= */
 
 .discover-button {
-    min-width: 126px;
-    min-height: 37px;
-    padding: 10px 15px;
+    width: 100%;
+    min-height: 42px;
+    padding: 12px 0 10px;
 
-    display: inline-flex;
+    display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
 
-    border: 1px solid rgba(255, 255, 255, 0.48);
-    border-radius: 2px;
+    border-top: 1px solid rgba(255,255,255,.24);
 
-    background: rgba(255, 255, 255, 0.07);
-    color: white;
-
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 1.8px;
+    color: var(--red);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
 
     transition:
-        background 0.3s ease,
-        border-color 0.3s ease,
-        color 0.3s ease,
-        transform 0.3s ease;
+        color .3s ease,
+        border-color .3s ease,
+        padding .3s ease;
 }
 
+.discover-button span {
+    font-size: 17px;
+    transition: transform .3s ease;
+}
 
 .discover-button:hover {
-    background: var(--italy-green);
-    border-color: var(--italy-green);
-    color: white;
+    color: var(--green-light);
+    border-color: var(--green-light);
+    padding-left: 5px;
+}
 
-    transform: translateX(4px);
+.discover-button:hover span {
+    transform: translateX(5px);
 }
 
 
 /* =========================================
-   RESPONSIVE - TABLETS
+   SLIDER CONTROLS
 ========================================= */
 
-@media (max-width: 900px) {
+.slider-controls {
+    width: 89.6%;
+    max-width: 1600px;
+    margin: 12px auto 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.slider-progress {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.progress-track {
+    width: 100%;
+    max-width: 700px;
+    height: 5px;
+
+    overflow: hidden;
+
+    background: #1b293c;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    display: block;
+    width: 8%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        var(--green),
+        #e9eee9,
+        var(--red)
+    );
+
+    border-radius: 20px;
+    transition: width .25s ease;
+}
+
+.progress-label {
+    flex-shrink: 0;
+
+    color: #8997a9;
+    font-family: var(--font-title);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.slider-arrows {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slider-arrow {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.035);
+    color: white;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    transition:
+        background .3s ease,
+        border-color .3s ease,
+        transform .3s ease;
+}
+
+.slider-arrow:hover {
+    background: var(--green);
+    border-color: var(--green);
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
 
     .site-header {
         padding: 0 4%;
     }
 
-    .cities-section {
-        padding-top: 55px;
-    }
-
-    .cities-container {
-        padding-left: 4%;
-        padding-right: 4%;
+    .cities-intro,
+    .slider-heading,
+    .cities-container,
+    .slider-controls {
+        width: 92%;
     }
 
     .city-card {
-        width: 245px;
-        height: 390px;
+        width: 270px;
+        height: 440px;
+        flex-basis: 270px;
     }
 
 }
 
 
 /* =========================================
-   RESPONSIVE - MOBILE
+   MOBILE
 ========================================= */
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
 
     .site-header {
-        min-height: 68px;
-        padding: 0 5%;
+        height: 70px;
+        padding: 0 4%;
 
-        gap: 12px;
+        gap: 10px;
     }
 
     .logo {
         gap: 7px;
-        font-size: 12px;
-        letter-spacing: 0.8px;
+        font-size: 11px;
+        letter-spacing: .7px;
     }
 
     .logo-symbol {
         font-size: 20px;
     }
 
+    .main-navigation {
+        gap: 12px;
+    }
+
+    .main-navigation a {
+        font-size: 8px;
+        letter-spacing: .7px;
+    }
+
+    .main-navigation a.active::after {
+        bottom: -9px;
+    }
+
     .header-actions {
-        gap: 11px;
+        gap: 8px;
     }
 
     .back-button {
         display: none;
     }
 
-    .header-explore {
-        font-size: 9px;
-        letter-spacing: 0.5px;
+    .language-selector {
+        gap: 2px;
+        padding: 3px;
     }
 
     .language-btn {
-        width: 29px;
-        height: 27px;
+        width: 27px;
+        height: 26px;
         font-size: 9px;
     }
 
     .cities-section {
-        min-height: calc(100vh - 68px);
-        padding-top: 48px;
-        padding-bottom: 45px;
+        min-height: calc(100vh - 70px);
+        padding: 43px 0 40px;
     }
 
-    .cities-heading {
-        width: 88%;
-        margin-bottom: 30px;
+    .cities-intro {
+        width: 90%;
+        margin-bottom: 32px;
+        align-items: flex-end;
+        gap: 10px;
     }
 
     .section-eyebrow {
-        font-size: 9px;
-        letter-spacing: 3px;
+        margin-bottom: 13px;
+        font-size: 8px;
+        letter-spacing: 2px;
     }
 
-    .cities-heading h1 {
+    .eyebrow-line {
+        width: 19px;
+    }
+
+    .cities-intro h1 {
+        margin-bottom: 12px;
         font-size: 27px;
-        line-height: 1.3;
     }
 
     .section-description {
-        font-size: 13px;
-        line-height: 1.6;
+        font-size: 12px;
+        line-height: 1.65;
     }
 
-    .cities-count {
-        margin-top: 15px;
-        font-size: 9px;
+    .destination-counter {
+        padding-bottom: 2px;
     }
 
-    .cities-container {
-        padding-left: 5%;
-        padding-right: 5%;
+    .counter-number {
+        font-size: 24px;
+    }
+
+    .counter-label {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .slider-heading {
+        width: 90%;
+        margin-bottom: 13px;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .slider-hint {
+        font-size: 7px;
+    }
+
+    .cities-container,
+    .slider-controls {
+        width: 90%;
     }
 
     .cities-track {
         gap: 15px;
+        padding-bottom: 14px;
     }
 
     .city-card {
-        width: 235px;
-        height: 365px;
+        width: 245px;
+        height: 390px;
+        flex-basis: 245px;
     }
 
     .city-content {
-        padding: 21px 18px;
+        padding: 21px 18px 17px;
     }
 
     .city-content h2 {
-        font-size: 22px;
+        font-size: 23px;
+    }
+
+    .city-content p {
+        font-size: 11px;
+    }
+
+    .city-category {
+        font-size: 7px;
+        padding: 9px 11px;
+    }
+
+    .slider-controls {
+        margin-top: 10px;
+    }
+
+    .slider-arrows {
+        gap: 7px;
+    }
+
+    .slider-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
     }
 
 }
@@ -666,23 +950,32 @@ button {
    SMALL MOBILE
 ========================================= */
 
-@media (max-width: 380px) {
+@media (max-width: 390px) {
 
     .logo {
-        font-size: 10px;
+        font-size: 9px;
     }
 
-    .header-actions {
-        gap: 7px;
+    .logo-symbol {
+        font-size: 17px;
     }
 
-    .header-explore {
-        font-size: 8px;
+    .main-navigation {
+        gap: 8px;
+    }
+
+    .main-navigation a {
+        font-size: 7px;
+    }
+
+    .cities-intro h1 {
+        font-size: 23px;
     }
 
     .city-card {
-        width: 215px;
-        height: 345px;
+        width: 225px;
+        height: 365px;
+        flex-basis: 225px;
     }
 
 }
@@ -695,7 +988,7 @@ button {
 @keyframes headerReveal {
     from {
         opacity: 0;
-        transform: translateY(-15px);
+        transform: translateY(-12px);
     }
 
     to {
@@ -703,12 +996,11 @@ button {
         transform: translateY(0);
     }
 }
-
 
 @keyframes revealUp {
     from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(22px);
     }
 
     to {
@@ -717,11 +1009,10 @@ button {
     }
 }
 
-
 @keyframes cardReveal {
     from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(20px);
     }
 
     to {
@@ -741,9 +1032,9 @@ button {
     *::before,
     *::after {
         scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
+        animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+        transition-duration: .01ms !important;
     }
 
 }
